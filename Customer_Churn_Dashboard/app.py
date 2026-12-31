@@ -1531,13 +1531,24 @@ elif page == "Robustness Analysis":
     import matplotlib.pyplot as plt
     import streamlit as st
 
+
     # ============================================================
     # 1. CONFIGURATION
     # ============================================================
-
-    OUTPUT_DIR = Path(
-        r"C:\Users\user\chapter_5_8_robustness_raw_outputs"
-    )
+    
+    BASE_DIR = Path(__file__).resolve().parent.parent
+    
+    OUTPUT_DIRS = [
+        BASE_DIR / "01_random_seed",
+        BASE_DIR / "03_gaussian_noise",
+        BASE_DIR / "04_feature_corruption",
+        BASE_DIR / "05_shap_stability_quantification",
+        BASE_DIR / "feature_rankings",
+        BASE_DIR / "logs",
+        BASE_DIR / "metrics",
+        BASE_DIR / "plots 2",
+        BASE_DIR / "plots 3",
+    ]
 
     st.title("Robustness Analysis")
     st.write(
@@ -1562,16 +1573,21 @@ elif page == "Robustness Analysis":
     # ============================================================
     # 2. AUTOMATIC CSV DISCOVERY
     # ============================================================
-
+    
     def find_csv(keyword):
-        if not OUTPUT_DIR.exists():
-            return None
-
-        matches = [
-            path for path in OUTPUT_DIR.rglob("*.csv")
-            if keyword.lower() in path.stem.lower()
-        ]
-
+    
+        matches = []
+    
+        for directory in OUTPUT_DIRS:
+    
+            if directory.exists():
+    
+                matches.extend([
+                    path
+                    for path in directory.rglob("*.csv")
+                    if keyword.lower() in path.stem.lower()
+                ])
+    
         return matches[0] if matches else None
 
     FILE_KEYWORDS = {
