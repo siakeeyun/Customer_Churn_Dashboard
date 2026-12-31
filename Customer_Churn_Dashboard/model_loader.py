@@ -7,14 +7,7 @@ import joblib
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent
-
-print("CURRENT FILE:", Path(__file__).resolve())
-print("CURRENT DIRECTORY:", BASE_DIR)
-print("PARENT DIRECTORY:", BASE_DIR.parent)
-print("ROOT FILES:", [f.name for f in BASE_DIR.iterdir()])
-print("PARENT FILES:", [f.name for f in BASE_DIR.parent.iterdir()])
-
-MODEL_DIR = BASE_DIR / "fyp_models"
+MODEL_DIR = BASE_DIR.parent / "fyp_models"
 print("BASE_DIR:", BASE_DIR)
 print("MODEL_DIR:", MODEL_DIR)
 print("MODEL FILES:", list(MODEL_DIR.glob("*")))
