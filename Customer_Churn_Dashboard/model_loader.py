@@ -8,6 +8,9 @@ import joblib
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "fyp_models"
+print("BASE_DIR:", BASE_DIR)
+print("MODEL_DIR:", MODEL_DIR)
+print("MODEL FILES:", list(MODEL_DIR.glob("*")))
 
 MODEL_PATHS = {
     "Logistic Regression": MODEL_DIR / "best_lr.pkl",
