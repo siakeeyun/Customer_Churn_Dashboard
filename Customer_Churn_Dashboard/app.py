@@ -1229,7 +1229,7 @@ elif page == "Model Performance":
     # Load Test Dataset
     # ========================================================
 
-    BASE_DIR = Path(r"C:\Users\user")
+    BASE_DIR = Path(__file__).resolve().parent.parent
 
     X_TEST_PATH = BASE_DIR / "X_test.csv"
     Y_TEST_PATH = BASE_DIR / "y_test.csv"
