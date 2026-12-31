@@ -6,7 +6,7 @@ import joblib
 # Model directory
 # ============================================================
 
-BASE_DIR = Path(r"C:\Users\user")
+BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "fyp_models"
 
 MODEL_PATHS = {
