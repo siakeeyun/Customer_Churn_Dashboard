@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,ConditionID,NoiseLevel,NoiseSeed,RelativeImportance
+Random Forest,probability,1,tenure,0.0641734056861867,BASELINE,gaussian_noise,BASELINE,0.0,,0.1620011811167425
+Random Forest,probability,2,InternetService_Fiber optic,0.0547304065521906,BASELINE,gaussian_noise,BASELINE,0.0,,0.13816300396790174
+Random Forest,probability,3,TotalCharges,0.0374510235162443,BASELINE,gaussian_noise,BASELINE,0.0,,0.09454243512228647
+Random Forest,probability,4,Contract_Two year,0.0356461931452363,BASELINE,gaussian_noise,BASELINE,0.0,,0.08998626970310257
+Random Forest,probability,5,Contract_One year,0.0207718170585128,BASELINE,gaussian_noise,BASELINE,0.0,,0.052436969199911136
+Random Forest,probability,6,MonthlyCharges,0.019999519577649,BASELINE,gaussian_noise,BASELINE,0.0,,0.050487359346177735
+Random Forest,probability,7,PaymentMethod_Electronic check,0.0172747949321342,BASELINE,gaussian_noise,BASELINE,0.0,,0.04360898650510055
+Random Forest,probability,8,OnlineSecurity_Yes,0.0135906607302319,BASELINE,gaussian_noise,BASELINE,0.0,,0.03430865273414052
+Random Forest,probability,9,TechSupport_Yes,0.0119034065207149,BASELINE,gaussian_noise,BASELINE,0.0,,0.030049299940514588
+Random Forest,probability,10,DeviceProtection_No internet service,0.0100570591249544,BASELINE,gaussian_noise,BASELINE,0.0,,0.025388327756371863
+Random Forest,probability,11,TechSupport_No internet service,0.0100076498809233,BASELINE,gaussian_noise,BASELINE,0.0,,0.025263597647294196
+Random Forest,probability,12,OnlineSecurity_No internet service,0.0094286940941423,BASELINE,gaussian_noise,BASELINE,0.0,,0.02380206509701093
+Random Forest,probability,13,StreamingMovies_No internet service,0.0093807304432048,BASELINE,gaussian_noise,BASELINE,0.0,,0.023680984284492692
+Random Forest,probability,14,MultipleLines_Yes,0.0083638402035087,BASELINE,gaussian_noise,BASELINE,0.0,,0.021113917473321173
+Random Forest,probability,15,StreamingTV_No internet service,0.0078014597748333,BASELINE,gaussian_noise,BASELINE,0.0,,0.019694228231209383
+Random Forest,probability,16,PaperlessBilling_Yes,0.0077757772576695,BASELINE,gaussian_noise,BASELINE,0.0,,0.01962939455018375
+Random Forest,probability,17,InternetService_No,0.0072906552748465,BASELINE,gaussian_noise,BASELINE,0.0,,0.018404738738906797
+Random Forest,probability,18,SeniorCitizen_1,0.0066256114265795,BASELINE,gaussian_noise,BASELINE,0.0,,0.01672588302349526
+Random Forest,probability,19,StreamingTV_Yes,0.0065304112832777,BASELINE,gaussian_noise,BASELINE,0.0,,0.016485557058362722
+Random Forest,probability,20,OnlineBackup_No internet service,0.0061819580192614,BASELINE,gaussian_noise,BASELINE,0.0,,0.015605911670510486
+Random Forest,probability,21,OnlineBackup_Yes,0.0059830477429518,BASELINE,gaussian_noise,BASELINE,0.0,,0.015103776878787114
+Random Forest,probability,22,StreamingMovies_Yes,0.0047605272811038,BASELINE,gaussian_noise,BASELINE,0.0,,0.012017611252371064
+Random Forest,probability,23,Dependents_Yes,0.0044155975434454,BASELINE,gaussian_noise,BASELINE,0.0,,0.011146860755253894
+Random Forest,probability,24,gender_Male,0.0034068369307801,BASELINE,gaussian_noise,BASELINE,0.0,,0.008600316607122394
+Random Forest,probability,25,Partner_Yes,0.0028165420576739,BASELINE,gaussian_noise,BASELINE,0.0,,0.007110159342943629
+Random Forest,probability,26,PaymentMethod_Credit card (automatic),0.0023811147593627,BASELINE,gaussian_noise,BASELINE,0.0,,0.006010954214859391
+Random Forest,probability,27,PaymentMethod_Mailed check,0.0022816114953374,BASELINE,gaussian_noise,BASELINE,0.0,,0.0057597653286734826
+Random Forest,probability,28,MultipleLines_No phone service,0.0017943437650666,BASELINE,gaussian_noise,BASELINE,0.0,,0.004529692731156108
+Random Forest,probability,29,DeviceProtection_Yes,0.0017032136844341,BASELINE,gaussian_noise,BASELINE,0.0,,0.004299641348657848
+Random Forest,probability,30,PhoneService_Yes,0.001601335986322,BASELINE,gaussian_noise,BASELINE,0.0,,0.004042458373138011

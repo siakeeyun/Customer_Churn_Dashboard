@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,ConditionID,NoiseLevel,NoiseSeed,RelativeImportance
+Logistic Regression,,1,MonthlyCharges,2.194585860564502,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.2282254402728782
+Logistic Regression,,2,InternetService_Fiber optic,1.3584999391263979,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.14127688156983265
+Logistic Regression,,3,tenure,1.2259621898347288,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.12749364951297118
+Logistic Regression,,4,TotalCharges,0.5112968880423887,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.05317219958466827
+Logistic Regression,,5,Contract_Two year,0.48425971361607595,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.05036047499094807
+Logistic Regression,,6,StreamingTV_Yes,0.471391326769527,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.04902223012824768
+Logistic Regression,,7,StreamingMovies_Yes,0.4554898874339014,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.04736856368549929
+Logistic Regression,,8,MultipleLines_Yes,0.3293890191308475,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.034254733552713364
+Logistic Regression,,9,MultipleLines_No phone service,0.3133708648346601,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.03258892936509961
+Logistic Regression,,10,Contract_One year,0.2658321861005941,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.027645155654062236
+Logistic Regression,,11,DeviceProtection_Yes,0.18030982500707995,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.018751277832065004
+Logistic Regression,,12,OnlineSecurity_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,13,StreamingTV_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,14,InternetService_No,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,15,TechSupport_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,16,StreamingMovies_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,17,DeviceProtection_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,18,OnlineBackup_No internet service,0.15313742668167254,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015925490660771115
+Logistic Regression,,19,PhoneService_Yes,0.1465102497382546,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.015236298953644754
+Logistic Regression,,20,PaymentMethod_Electronic check,0.13700528942887982,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.01424783284240074
+Logistic Regression,,21,PaperlessBilling_Yes,0.12280727719441512,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.01277131390029067
+Logistic Regression,,22,Dependents_Yes,0.07894006608839092,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.008209353601484939
+Logistic Regression,,23,OnlineBackup_Yes,0.07625605200210384,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.007930230188020537
+Logistic Regression,,24,SeniorCitizen_1,0.06655004583142683,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.0069208563597282875
+Logistic Regression,,25,PaymentMethod_Mailed check,0.040061661771166546,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.004166203091017723
+Logistic Regression,,26,gender_Male,0.025745245586454264,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.0026773707579572747
+Logistic Regression,,27,OnlineSecurity_Yes,0.021442698146863556,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.0022299283491909335
+Logistic Regression,,28,Partner_Yes,0.01532654167373511,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.0015938800956500569
+Logistic Regression,,29,PaymentMethod_Credit card (automatic),0.014977178364462215,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.001557548140493157
+Logistic Regression,,30,TechSupport_Yes,0.007896675835407374,EXP-34,gaussian_noise,NOISE_100,0.1,3710.0,0.0008212129457375023

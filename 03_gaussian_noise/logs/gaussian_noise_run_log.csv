@@ -1,0 +1,10 @@
+ExperimentID,ConditionID,NoiseLevel,NoiseSeed,Model,Status,Error,Traceback
+EXP-34,NOISE_100,0.1,3710,Logistic Regression,success,,
+EXP-35,NOISE_100,0.1,3710,Random Forest,success,,
+EXP-36,NOISE_100,0.1,3710,XGBoost,success,,
+EXP-37,NOISE_250,0.25,3725,Logistic Regression,success,,
+EXP-38,NOISE_250,0.25,3725,Random Forest,success,,
+EXP-39,NOISE_250,0.25,3725,XGBoost,success,,
+EXP-40,NOISE_500,0.5,4050,Logistic Regression,success,,
+EXP-41,NOISE_500,0.5,4050,Random Forest,success,,
+EXP-42,NOISE_500,0.5,4050,XGBoost,success,,

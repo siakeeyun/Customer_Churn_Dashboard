@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,ConditionID,NoiseLevel,NoiseSeed,RelativeImportance
+Random Forest,,1,tenure,0.06299364420077688,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.1605189705170463
+Random Forest,,2,InternetService_Fiber optic,0.054762007447257004,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.13954330108071614
+Random Forest,,3,TotalCharges,0.03613233853670253,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.09207160274454101
+Random Forest,,4,Contract_Two year,0.03544375167320691,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.09031696137012574
+Random Forest,,5,Contract_One year,0.020727886098096754,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.05281832762137697
+Random Forest,,6,MonthlyCharges,0.02049091747689169,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.05221448957385198
+Random Forest,,7,PaymentMethod_Electronic check,0.01715591482980072,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.04371631172790249
+Random Forest,,8,OnlineSecurity_Yes,0.01348172766307208,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.034353831608313685
+Random Forest,,9,TechSupport_Yes,0.011751049260165946,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.029943756289522196
+Random Forest,,10,DeviceProtection_No internet service,0.010015413273309015,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.025521048168134036
+Random Forest,,11,TechSupport_No internet service,0.00984757510646484,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.02509336677111203
+Random Forest,,12,OnlineSecurity_No internet service,0.009336530445800403,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.02379113439737238
+Random Forest,,13,StreamingMovies_No internet service,0.009242495405488148,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.02355151644773698
+Random Forest,,14,MultipleLines_Yes,0.008242494439708495,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.021003336745172282
+Random Forest,,15,StreamingTV_No internet service,0.00774327909095849,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.01973124755483662
+Random Forest,,16,PaperlessBilling_Yes,0.007718729721077506,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.019668691409210598
+Random Forest,,17,InternetService_No,0.007203561424882457,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.01835595128125924
+Random Forest,,18,SeniorCitizen_1,0.006642609619565159,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.016926546657322582
+Random Forest,,19,StreamingTV_Yes,0.0065602750642425696,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.016716743617253376
+Random Forest,,20,OnlineBackup_No internet service,0.006111396724561116,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.015572922047835752
+Random Forest,,21,OnlineBackup_Yes,0.006009979700401314,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.01531449349496227
+Random Forest,,22,StreamingMovies_Yes,0.004778430984239018,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.012176289084531862
+Random Forest,,23,Dependents_Yes,0.0044545012157308295,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.011350858620546763
+Random Forest,,24,gender_Male,0.0033139320793213363,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.008444486304691596
+Random Forest,,25,Partner_Yes,0.0027009481493844847,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.006882494604967972
+Random Forest,,26,PaymentMethod_Credit card (automatic),0.0023555169904813872,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.006002274787316089
+Random Forest,,27,PaymentMethod_Mailed check,0.002137983642578643,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.005447961260904096
+Random Forest,,28,MultipleLines_No phone service,0.0017909665000708625,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.00456370007592523
+Random Forest,,29,DeviceProtection_Yes,0.001707021239716448,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.004349792673951019
+Random Forest,,30,PhoneService_Yes,0.0015845018139500216,EXP-35,gaussian_noise,NOISE_100,0.1,3710.0,0.004037591461560707

@@ -1,0 +1,31 @@
+Model,Feature,ExperimentsInTopK,Experiments,BestRank,WorstRank,MeanRank
+Logistic Regression,Contract_One year,4,"BASELINE, EXP-34, EXP-37, EXP-40",10,10,10.0
+Logistic Regression,Contract_Two year,4,"BASELINE, EXP-34, EXP-37, EXP-40",5,5,5.0
+Logistic Regression,InternetService_Fiber optic,4,"BASELINE, EXP-34, EXP-37, EXP-40",2,2,2.0
+Logistic Regression,MonthlyCharges,4,"BASELINE, EXP-34, EXP-37, EXP-40",1,1,1.0
+Logistic Regression,MultipleLines_No phone service,4,"BASELINE, EXP-34, EXP-37, EXP-40",9,9,9.0
+Logistic Regression,MultipleLines_Yes,4,"BASELINE, EXP-34, EXP-37, EXP-40",8,8,8.0
+Logistic Regression,StreamingMovies_Yes,4,"BASELINE, EXP-34, EXP-37, EXP-40",7,7,7.0
+Logistic Regression,StreamingTV_Yes,4,"BASELINE, EXP-34, EXP-37, EXP-40",6,6,6.0
+Logistic Regression,TotalCharges,4,"BASELINE, EXP-34, EXP-37, EXP-40",4,4,4.0
+Logistic Regression,tenure,4,"BASELINE, EXP-34, EXP-37, EXP-40",3,3,3.0
+Random Forest,Contract_One year,4,"BASELINE, EXP-35, EXP-38, EXP-41",5,6,5.25
+Random Forest,Contract_Two year,4,"BASELINE, EXP-35, EXP-38, EXP-41",4,4,4.0
+Random Forest,DeviceProtection_No internet service,4,"BASELINE, EXP-35, EXP-38, EXP-41",10,10,10.0
+Random Forest,InternetService_Fiber optic,4,"BASELINE, EXP-35, EXP-38, EXP-41",2,2,2.0
+Random Forest,MonthlyCharges,4,"BASELINE, EXP-35, EXP-38, EXP-41",5,6,5.75
+Random Forest,OnlineSecurity_Yes,4,"BASELINE, EXP-35, EXP-38, EXP-41",8,8,8.0
+Random Forest,PaymentMethod_Electronic check,4,"BASELINE, EXP-35, EXP-38, EXP-41",7,7,7.0
+Random Forest,TechSupport_Yes,4,"BASELINE, EXP-35, EXP-38, EXP-41",9,9,9.0
+Random Forest,TotalCharges,4,"BASELINE, EXP-35, EXP-38, EXP-41",3,3,3.0
+Random Forest,tenure,4,"BASELINE, EXP-35, EXP-38, EXP-41",1,1,1.0
+XGBoost,Contract_One year,4,"BASELINE, EXP-36, EXP-39, EXP-42",4,4,4.0
+XGBoost,Contract_Two year,4,"BASELINE, EXP-36, EXP-39, EXP-42",3,3,3.0
+XGBoost,InternetService_Fiber optic,4,"BASELINE, EXP-36, EXP-39, EXP-42",2,2,2.0
+XGBoost,InternetService_No,4,"BASELINE, EXP-36, EXP-39, EXP-42",6,6,6.0
+XGBoost,MonthlyCharges,4,"BASELINE, EXP-36, EXP-39, EXP-42",7,7,7.0
+XGBoost,OnlineSecurity_Yes,4,"BASELINE, EXP-36, EXP-39, EXP-42",8,9,8.5
+XGBoost,PaperlessBilling_Yes,4,"BASELINE, EXP-36, EXP-39, EXP-42",10,10,10.0
+XGBoost,PaymentMethod_Electronic check,4,"BASELINE, EXP-36, EXP-39, EXP-42",5,5,5.0
+XGBoost,TotalCharges,4,"BASELINE, EXP-36, EXP-39, EXP-42",8,9,8.5
+XGBoost,tenure,4,"BASELINE, EXP-36, EXP-39, EXP-42",1,1,1.0

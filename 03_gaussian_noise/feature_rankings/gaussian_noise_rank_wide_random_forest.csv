@@ -1,0 +1,31 @@
+Feature,BASELINE,NOISE_100,NOISE_250,NOISE_500
+Contract_One year,5,5,6,5
+Contract_Two year,4,4,4,4
+Dependents_Yes,23,23,23,23
+DeviceProtection_No internet service,10,10,10,10
+DeviceProtection_Yes,29,29,29,29
+InternetService_Fiber optic,2,2,2,2
+InternetService_No,17,17,17,17
+MonthlyCharges,6,6,5,6
+MultipleLines_No phone service,28,28,28,28
+MultipleLines_Yes,14,14,14,15
+OnlineBackup_No internet service,20,20,20,21
+OnlineBackup_Yes,21,21,21,20
+OnlineSecurity_No internet service,12,12,12,12
+OnlineSecurity_Yes,8,8,8,8
+PaperlessBilling_Yes,16,16,15,14
+Partner_Yes,25,25,25,25
+PaymentMethod_Credit card (automatic),26,26,26,26
+PaymentMethod_Electronic check,7,7,7,7
+PaymentMethod_Mailed check,27,27,27,27
+PhoneService_Yes,30,30,30,30
+SeniorCitizen_1,18,18,18,18
+StreamingMovies_No internet service,13,13,13,13
+StreamingMovies_Yes,22,22,22,22
+StreamingTV_No internet service,15,15,16,16
+StreamingTV_Yes,19,19,19,19
+TechSupport_No internet service,11,11,11,11
+TechSupport_Yes,9,9,9,9
+TotalCharges,3,3,3,3
+gender_Male,24,24,24,24
+tenure,1,1,1,1
