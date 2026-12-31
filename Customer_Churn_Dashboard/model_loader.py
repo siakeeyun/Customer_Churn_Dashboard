@@ -23,20 +23,31 @@ MODEL_PATHS = {
 # Load optimized models
 # ============================================================
 
+
 def load_models():
 
     models = {}
+
+    print("BASE_DIR:", BASE_DIR)
+    print("MODEL_DIR:", MODEL_DIR)
+    print("MODEL_DIR EXISTS:", MODEL_DIR.exists())
+
+    if MODEL_DIR.exists():
+        print("MODEL FILES:", [f.name for f in MODEL_DIR.iterdir()])
 
     for model_name, model_path in MODEL_PATHS.items():
 
         if not model_path.exists():
             raise FileNotFoundError(
-                f"Model file not found: {model_path}"
+                f"Missing model: {model_path.name}. "
+                f"Available files: "
+                f"{[f.name for f in MODEL_DIR.iterdir()] if MODEL_DIR.exists() else 'Folder not found'}"
             )
 
         models[model_name] = joblib.load(model_path)
 
     return models
+
 
 
 # ============================================================
