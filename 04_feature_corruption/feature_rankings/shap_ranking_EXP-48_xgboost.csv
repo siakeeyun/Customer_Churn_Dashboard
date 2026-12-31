@@ -1,0 +1,31 @@
+Model,Strategy,CorruptionSeed,CorruptionLevel,ConditionID,ExperimentID,ScenarioFamily,Feature,MeanAbsSHAP,Rank,RelativeImportance
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,tenure,0.4877517819404602,1,0.1767471581697464
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,Contract_Two year,0.4534004330635071,2,0.16429921984672546
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,InternetService_Fiber optic,0.37248215079307556,3,0.13497677445411682
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,Contract_One year,0.22158877551555634,4,0.08029737323522568
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,PaymentMethod_Electronic check,0.17653003334999084,5,0.06396938860416412
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,MonthlyCharges,0.15071845054626465,6,0.054616011679172516
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,InternetService_No,0.1299562156200409,7,0.04709237813949585
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,OnlineSecurity_Yes,0.10595028102397919,8,0.03839332237839699
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,TotalCharges,0.08275675773620605,9,0.029988659545779228
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,PaperlessBilling_Yes,0.08201306313276291,10,0.029719164595007896
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,TechSupport_Yes,0.07138312608003616,11,0.02586718276143074
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,StreamingTV_Yes,0.069976307451725,12,0.02535739354789257
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,MultipleLines_Yes,0.0675731897354126,13,0.024486571550369263
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,SeniorCitizen_1,0.06411802023649216,14,0.023234518244862556
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,StreamingMovies_Yes,0.06038740277290344,15,0.02188265137374401
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,PhoneService_Yes,0.04720771312713623,16,0.017106711864471436
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,OnlineSecurity_No internet service,0.03085450828075409,17,0.011180782690644264
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,Dependents_Yes,0.02997586876153946,18,0.010862388648092747
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,OnlineBackup_Yes,0.029956281185150146,19,0.010855291038751602
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,gender_Male,0.007558440323919058,20,0.0027389605529606342
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,DeviceProtection_Yes,0.004816908854991198,21,0.0017455086344853044
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,OnlineBackup_No internet service,0.004441843833774328,22,0.0016095959581434727
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,MultipleLines_No phone service,0.0030973420944064856,23,0.001122387358918786
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,PaymentMethod_Mailed check,0.0028870543465018272,24,0.0010461851488798857
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,Partner_Yes,0.0015774447238072753,25,0.0005716204177588224
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,PaymentMethod_Credit card (automatic),0.0006424152525141835,26,0.00023279273591469973
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,StreamingTV_No internet service,0.0,27,0.0
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,TechSupport_No internet service,0.0,28,0.0
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,DeviceProtection_No internet service,0.0,29,0.0
+XGBoost,Random Feature Swapping,4748.0,0.25,CORRUPTION_025,EXP-48,feature_corruption,StreamingMovies_No internet service,0.0,30,0.0

@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,ConditionID,CorruptionLevel,CorruptionSeed,Strategy,RelativeImportance
+Random Forest,,1,tenure,0.06323531386351455,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.1619639016115073
+Random Forest,,2,InternetService_Fiber optic,0.053959204355434394,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.13820510615511103
+Random Forest,,3,Contract_Two year,0.03645075726765265,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.09336091659963032
+Random Forest,,4,TotalCharges,0.036225476952481066,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.09278390864992339
+Random Forest,,5,Contract_One year,0.020676418355156267,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.052958278903793024
+Random Forest,,6,MonthlyCharges,0.01958623393591077,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05016600175311451
+Random Forest,,7,PaymentMethod_Electronic check,0.017078279671069996,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.04374240656588166
+Random Forest,,8,OnlineSecurity_Yes,0.013363384654350451,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.03422748754003968
+Random Forest,,9,TechSupport_Yes,0.011689234163624359,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.029939504626757006
+Random Forest,,10,DeviceProtection_No internet service,0.010087742434899337,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.025837621787324766
+Random Forest,,11,TechSupport_No internet service,0.00990717305619086,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02537513145873536
+Random Forest,,12,OnlineSecurity_No internet service,0.00950395348659119,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02434236968831967
+Random Forest,,13,StreamingMovies_No internet service,0.00932692842296213,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.023888957374271987
+Random Forest,,14,MultipleLines_Yes,0.007956923899082263,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02037998012159442
+Random Forest,,15,StreamingTV_No internet service,0.007740004420611625,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.019824386689347558
+Random Forest,,16,PaperlessBilling_Yes,0.007598353893409686,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01946157877950669
+Random Forest,,17,InternetService_No,0.00722921481578248,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01851610699172022
+Random Forest,,18,SeniorCitizen_1,0.006605916258509451,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01691965937350083
+Random Forest,,19,StreamingTV_Yes,0.006237487851319523,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0159760078179509
+Random Forest,,20,OnlineBackup_No internet service,0.0061607227170743925,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015779390138834008
+Random Forest,,21,OnlineBackup_Yes,0.005945434025150604,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01522797362191634
+Random Forest,,22,StreamingMovies_Yes,0.004555473844691905,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.011667884169405262
+Random Forest,,23,Dependents_Yes,0.004312841733114913,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.011046433257782253
+Random Forest,,24,gender_Male,0.003373527640246793,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.008640578585376285
+Random Forest,,25,Partner_Yes,0.0025601403918966478,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.006557258930346497
+Random Forest,,26,PaymentMethod_Credit card (automatic),0.0021813988454951598,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.005587192446768021
+Random Forest,,27,PaymentMethod_Mailed check,0.00209690363641065,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0053707758134870515
+Random Forest,,28,DeviceProtection_Yes,0.0017143102412688046,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.004390843632843292
+Random Forest,,29,MultipleLines_No phone service,0.001655230746471452,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.004239523984090241
+Random Forest,,30,PhoneService_Yes,0.001414457019095412,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.003622832931120405

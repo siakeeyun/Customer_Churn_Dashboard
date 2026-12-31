@@ -1,0 +1,361 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,ConditionID,CorruptionLevel,CorruptionSeed,Strategy,RelativeImportance
+Logistic Regression,raw_log_odds,1,MonthlyCharges,2.1869372732927186,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.2277880517486471
+Logistic Regression,raw_log_odds,2,InternetService_Fiber optic,1.358499939126376,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.14149928222144914
+Logistic Regression,raw_log_odds,3,tenure,1.220069814949146,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.12708061156512168
+Logistic Regression,raw_log_odds,4,TotalCharges,0.5097241660575724,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0530920919101813
+Logistic Regression,raw_log_odds,5,Contract_Two year,0.4842597136160784,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.05043975337202076
+Logistic Regression,raw_log_odds,6,StreamingTV_Yes,0.4713913267695241,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.049099401819773854
+Logistic Regression,raw_log_odds,7,StreamingMovies_Yes,0.4554898874339053,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.04744313214505827
+Logistic Regression,raw_log_odds,8,MultipleLines_Yes,0.3293890191308555,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.03430865798096105
+Logistic Regression,raw_log_odds,9,MultipleLines_No phone service,0.313370864834655,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.03264023145391801
+Logistic Regression,raw_log_odds,10,Contract_One year,0.2658321861005979,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.02768867516385962
+Logistic Regression,raw_log_odds,11,DeviceProtection_Yes,0.1803098250070768,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.018780796436681346
+Logistic Regression,raw_log_odds,12,OnlineSecurity_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,13,StreamingTV_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,14,InternetService_No,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,15,TechSupport_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,16,StreamingMovies_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,17,DeviceProtection_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,18,OnlineBackup_No internet service,0.1531374266816732,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01595056085952521
+Logistic Regression,raw_log_odds,19,PhoneService_Yes,0.1465102497382513,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.015260284214204358
+Logistic Regression,raw_log_odds,20,PaymentMethod_Electronic check,0.1370052894288793,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.014270262041524389
+Logistic Regression,raw_log_odds,21,PaperlessBilling_Yes,0.1228072771944149,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01279141873628286
+Logistic Regression,raw_log_odds,22,Dependents_Yes,0.0789400660883914,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.008222276916114048
+Logistic Regression,raw_log_odds,23,OnlineBackup_Yes,0.0762560520021048,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.007942714101465676
+Logistic Regression,raw_log_odds,24,SeniorCitizen_1,0.0665500458314263,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.006931751298426344
+Logistic Regression,raw_log_odds,25,PaymentMethod_Mailed check,0.0400616617711658,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.004172761604143946
+Logistic Regression,raw_log_odds,26,gender_Male,0.0257452455864541,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0026815855239867618
+Logistic Regression,raw_log_odds,27,OnlineSecurity_Yes,0.021442698146863,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0022334387431945696
+Logistic Regression,raw_log_odds,28,Partner_Yes,0.015326541673735,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0015963892108565528
+Logistic Regression,raw_log_odds,29,PaymentMethod_Credit card (automatic),0.0149771783644621,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0015600000612711535
+Logistic Regression,raw_log_odds,30,TechSupport_Yes,0.0078966758354074,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0008225057141807236
+Random Forest,probability,1,tenure,0.0641734056861867,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.1620011811167425
+Random Forest,probability,2,InternetService_Fiber optic,0.0547304065521906,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.13816300396790174
+Random Forest,probability,3,TotalCharges,0.0374510235162443,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.09454243512228647
+Random Forest,probability,4,Contract_Two year,0.0356461931452363,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.08998626970310257
+Random Forest,probability,5,Contract_One year,0.0207718170585128,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.052436969199911136
+Random Forest,probability,6,MonthlyCharges,0.019999519577649,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.050487359346177735
+Random Forest,probability,7,PaymentMethod_Electronic check,0.0172747949321342,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.04360898650510055
+Random Forest,probability,8,OnlineSecurity_Yes,0.0135906607302319,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.03430865273414052
+Random Forest,probability,9,TechSupport_Yes,0.0119034065207149,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.030049299940514588
+Random Forest,probability,10,DeviceProtection_No internet service,0.0100570591249544,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.025388327756371863
+Random Forest,probability,11,TechSupport_No internet service,0.0100076498809233,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.025263597647294196
+Random Forest,probability,12,OnlineSecurity_No internet service,0.0094286940941423,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.02380206509701093
+Random Forest,probability,13,StreamingMovies_No internet service,0.0093807304432048,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.023680984284492692
+Random Forest,probability,14,MultipleLines_Yes,0.0083638402035087,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.021113917473321173
+Random Forest,probability,15,StreamingTV_No internet service,0.0078014597748333,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.019694228231209383
+Random Forest,probability,16,PaperlessBilling_Yes,0.0077757772576695,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01962939455018375
+Random Forest,probability,17,InternetService_No,0.0072906552748465,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.018404738738906797
+Random Forest,probability,18,SeniorCitizen_1,0.0066256114265795,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.01672588302349526
+Random Forest,probability,19,StreamingTV_Yes,0.0065304112832777,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.016485557058362722
+Random Forest,probability,20,OnlineBackup_No internet service,0.0061819580192614,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.015605911670510486
+Random Forest,probability,21,OnlineBackup_Yes,0.0059830477429518,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.015103776878787114
+Random Forest,probability,22,StreamingMovies_Yes,0.0047605272811038,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.012017611252371064
+Random Forest,probability,23,Dependents_Yes,0.0044155975434454,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.011146860755253894
+Random Forest,probability,24,gender_Male,0.0034068369307801,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.008600316607122394
+Random Forest,probability,25,Partner_Yes,0.0028165420576739,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.007110159342943629
+Random Forest,probability,26,PaymentMethod_Credit card (automatic),0.0023811147593627,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.006010954214859391
+Random Forest,probability,27,PaymentMethod_Mailed check,0.0022816114953374,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0057597653286734826
+Random Forest,probability,28,MultipleLines_No phone service,0.0017943437650666,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.004529692731156108
+Random Forest,probability,29,DeviceProtection_Yes,0.0017032136844341,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.004299641348657848
+Random Forest,probability,30,PhoneService_Yes,0.001601335986322,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.004042458373138011
+XGBoost,probability,1,tenure,0.0807758291779965,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.2030391535895017
+XGBoost,probability,2,InternetService_Fiber optic,0.0577828100460502,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.145243607687643
+XGBoost,probability,3,Contract_Two year,0.0530427385827147,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.13332890365224875
+XGBoost,probability,4,Contract_One year,0.0311115243719792,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.07820232413146846
+XGBoost,probability,5,PaymentMethod_Electronic check,0.0239345917833792,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.060162294917442155
+XGBoost,probability,6,InternetService_No,0.0216891646545965,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.05451816067190803
+XGBoost,probability,7,MonthlyCharges,0.0189413567848997,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0476112357939176
+XGBoost,probability,8,OnlineSecurity_Yes,0.0143007670564719,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.03594659031513396
+XGBoost,probability,9,TotalCharges,0.0132099687327569,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.033204745748043205
+XGBoost,probability,10,PaperlessBilling_Yes,0.0112236182207693,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.02821182978803103
+XGBoost,probability,11,TechSupport_Yes,0.0107859901488776,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.027111802289605785
+XGBoost,probability,12,MultipleLines_Yes,0.0103872830256417,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.026109606983711307
+XGBoost,probability,13,SeniorCitizen_1,0.0099919270040192,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.025115835049537072
+XGBoost,probability,14,StreamingTV_Yes,0.0097899182051323,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.024608063158353555
+XGBoost,probability,15,StreamingMovies_Yes,0.0080446454132686,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.02022112322782146
+XGBoost,probability,16,PhoneService_Yes,0.0065967232904388,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.016581607728264582
+XGBoost,probability,17,OnlineSecurity_No internet service,0.0046397437485831,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.011662519013065243
+XGBoost,probability,18,OnlineBackup_Yes,0.0040119521504405,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.010084494051704697
+XGBoost,probability,19,Dependents_Yes,0.0038588691002314,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.009699702545883527
+XGBoost,probability,20,gender_Male,0.0011972539747354,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.003009432848114425
+XGBoost,probability,21,OnlineBackup_No internet service,0.0009067374800791,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0022791868849461245
+XGBoost,probability,22,DeviceProtection_Yes,0.0006108371427443,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.001535408026212087
+XGBoost,probability,23,PaymentMethod_Mailed check,0.0004244669965617,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0010669456517574448
+XGBoost,probability,24,MultipleLines_No phone service,0.0003458693752891,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0008693816693169646
+XGBoost,probability,25,Partner_Yes,0.0001700805443719,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.00042751662375654237
+XGBoost,probability,26,PaymentMethod_Credit card (automatic),5.908943332447188e-05,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0001485279526112522
+XGBoost,probability,27,StreamingTV_No internet service,0.0,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0
+XGBoost,probability,28,TechSupport_No internet service,0.0,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0
+XGBoost,probability,29,DeviceProtection_No internet service,0.0,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0
+XGBoost,probability,30,StreamingMovies_No internet service,0.0,BASELINE,feature_corruption,BASELINE,0.0,,Clean test data,0.0
+Logistic Regression,,1,MonthlyCharges,2.186937273292718,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.22778805174864664
+Logistic Regression,,2,InternetService_Fiber optic,1.3584999391263979,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.14149928222145117
+Logistic Regression,,3,tenure,1.2200698149491471,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.12708061156512157
+Logistic Regression,,4,TotalCharges,0.5097241660575736,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.05309209191018133
+Logistic Regression,,5,Contract_Two year,0.48425971361607595,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.05043975337202041
+Logistic Regression,,6,StreamingTV_Yes,0.4713913267695269,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.04909940181977405
+Logistic Regression,,7,StreamingMovies_Yes,0.45548988743390145,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.047443132145057784
+Logistic Regression,,8,MultipleLines_Yes,0.3293890191308475,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.03430865798096015
+Logistic Regression,,9,MultipleLines_No phone service,0.3133708648346601,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.032640231453918485
+Logistic Regression,,10,Contract_One year,0.2658321861005941,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.027688675163859176
+Logistic Regression,,11,DeviceProtection_Yes,0.18030982500707995,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01878079643668164
+Logistic Regression,,12,OnlineSecurity_No internet service,0.15313742668167254,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,13,StreamingMovies_No internet service,0.15313742668167254,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,14,TechSupport_No internet service,0.15313742668167254,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,15,OnlineBackup_No internet service,0.15313742668167254,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,16,DeviceProtection_No internet service,0.15313742668167252,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,17,InternetService_No,0.15313742668167252,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,18,StreamingTV_No internet service,0.15313742668167252,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,19,PhoneService_Yes,0.1465102497382546,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015260284214204676
+Logistic Regression,,20,PaymentMethod_Electronic check,0.13700528942887985,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01427026204152442
+Logistic Regression,,21,PaperlessBilling_Yes,0.12280727719441512,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.012791418736282858
+Logistic Regression,,22,Dependents_Yes,0.07894006608839092,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.008222276916113984
+Logistic Regression,,23,OnlineBackup_Yes,0.07625605200210384,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.007942714101465562
+Logistic Regression,,24,SeniorCitizen_1,0.06655004583142683,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.006931751298426387
+Logistic Regression,,25,PaymentMethod_Mailed check,0.040061661771166546,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.004172761604144017
+Logistic Regression,,26,gender_Male,0.025745245586454264,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.002681585523986774
+Logistic Regression,,27,OnlineSecurity_Yes,0.021442698146863556,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0022334387431946234
+Logistic Regression,,28,Partner_Yes,0.01532654167373511,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0015963892108565613
+Logistic Regression,,29,PaymentMethod_Credit card (automatic),0.014977178364462215,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0015600000612711626
+Logistic Regression,,30,TechSupport_Yes,0.007896675835407374,EXP-43,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0008225057141807194
+Random Forest,,1,tenure,0.06354134227468283,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.1614446494410572
+Random Forest,,2,InternetService_Fiber optic,0.05444910787361857,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.13834327098464705
+Random Forest,,3,TotalCharges,0.03675356059645773,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.09338275670279565
+Random Forest,,4,Contract_Two year,0.035978636747782886,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.09141384473754319
+Random Forest,,5,Contract_One year,0.02084511382827955,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.052962873840743455
+Random Forest,,6,MonthlyCharges,0.01971201652911285,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.05008392149731045
+Random Forest,,7,PaymentMethod_Electronic check,0.017297354932112794,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.04394879464775094
+Random Forest,,8,OnlineSecurity_Yes,0.013406813272410485,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.03406377944503105
+Random Forest,,9,TechSupport_Yes,0.011815884989141366,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.030021578733124103
+Random Forest,,10,DeviceProtection_No internet service,0.010132650434620177,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.025744847980301744
+Random Forest,,11,TechSupport_No internet service,0.009995793255536947,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02539712382922747
+Random Forest,,12,OnlineSecurity_No internet service,0.009481226283698404,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.024089721728351176
+Random Forest,,13,StreamingMovies_No internet service,0.009330601821500412,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02370701792282437
+Random Forest,,14,MultipleLines_Yes,0.008207086533743474,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.020852411374075744
+Random Forest,,15,StreamingTV_No internet service,0.007784168304944114,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01977786867877688
+Random Forest,,16,PaperlessBilling_Yes,0.007744683190610566,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01967754564162474
+Random Forest,,17,InternetService_No,0.007276301942426274,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.018487491360256396
+Random Forest,,18,SeniorCitizen_1,0.006610242573213147,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01679518022045239
+Random Forest,,19,StreamingTV_Yes,0.006354545377173827,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01614550958555809
+Random Forest,,20,OnlineBackup_No internet service,0.006164487813552993,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015662614896306104
+Random Forest,,21,OnlineBackup_Yes,0.005964931853941164,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.015155586860855835
+Random Forest,,22,StreamingMovies_Yes,0.004689272431351259,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.011914415350881833
+Random Forest,,23,Dependents_Yes,0.004390588337065051,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.011155524412015573
+Random Forest,,24,gender_Male,0.003341532852846785,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0084901039340897
+Random Forest,,25,Partner_Yes,0.002711191604532415,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.006888544725245307
+Random Forest,,26,PaymentMethod_Credit card (automatic),0.002303506153364411,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.005852705185351575
+Random Forest,,27,PaymentMethod_Mailed check,0.0022343866635438155,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.005677087683357493
+Random Forest,,28,MultipleLines_No phone service,0.0017703164430272343,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.004497986780146245
+Random Forest,,29,DeviceProtection_Yes,0.0017286192860974342,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.004392043426697407
+Random Forest,,30,PhoneService_Yes,0.0015637703691455235,EXP-44,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0039731983936008505
+XGBoost,,1,tenure,0.08088566138243741,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.20287934222392554
+XGBoost,,2,InternetService_Fiber optic,0.05758496501724193,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.14443598067954322
+XGBoost,,3,Contract_Two year,0.053724092331019185,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.1347520478587718
+XGBoost,,4,Contract_One year,0.03129732003760226,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.07850068348429312
+XGBoost,,5,PaymentMethod_Electronic check,0.023830201154289077,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0597714780668869
+XGBoost,,6,InternetService_No,0.02181560411119631,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.05471841778446619
+XGBoost,,7,MonthlyCharges,0.019178539940679647,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.048104070628582414
+XGBoost,,8,OnlineSecurity_Yes,0.014290078800321722,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.035842715974463486
+XGBoost,,9,TotalCharges,0.012870081247879717,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.03228104429526559
+XGBoost,,10,PaperlessBilling_Yes,0.01131017667257153,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02836845448933823
+XGBoost,,11,TechSupport_Yes,0.01077855565463381,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02703502999124744
+XGBoost,,12,MultipleLines_Yes,0.010451294441429419,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.026214185622350103
+XGBoost,,13,SeniorCitizen_1,0.010019023489385744,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.025129953325621023
+XGBoost,,14,StreamingTV_Yes,0.009737802901244017,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02442458914899321
+XGBoost,,15,StreamingMovies_Yes,0.00806277633907211,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.02022324763390947
+XGBoost,,16,PhoneService_Yes,0.006544391832870904,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.016414799454143623
+XGBoost,,17,OnlineSecurity_No internet service,0.004667294433552135,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.011706619052880054
+XGBoost,,18,OnlineBackup_Yes,0.003997916863444185,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.01002767028987424
+XGBoost,,19,Dependents_Yes,0.0039201927802819106,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.009832720893437162
+XGBoost,,20,gender_Male,0.0012115170557544068,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.003038755932307792
+XGBoost,,21,OnlineBackup_No internet service,0.0009116315551805278,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.002286575977800658
+XGBoost,,22,DeviceProtection_Yes,0.0006114089188251255,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0015335504112972
+XGBoost,,23,PaymentMethod_Mailed check,0.0004251498805108073,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0010663710555174042
+XGBoost,,24,MultipleLines_No phone service,0.0003350935731692513,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0008404896806939348
+XGBoost,,25,Partner_Yes,0.0001665585166834598,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0004177660382445745
+XGBoost,,26,PaymentMethod_Credit card (automatic),6.117476645764398e-05,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.00015344000614580963
+XGBoost,,27,StreamingTV_No internet service,0.0,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0
+XGBoost,,28,TechSupport_No internet service,0.0,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0
+XGBoost,,29,DeviceProtection_No internet service,0.0,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0
+XGBoost,,30,StreamingMovies_No internet service,0.0,EXP-45,feature_corruption,CORRUPTION_010,0.1,4345.0,Random Feature Swapping,0.0
+Logistic Regression,,1,MonthlyCharges,2.1869372732927177,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.22778805174864658
+Logistic Regression,,2,InternetService_Fiber optic,1.3584999391263979,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.14149928222145117
+Logistic Regression,,3,tenure,1.2200698149491471,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.12708061156512157
+Logistic Regression,,4,TotalCharges,0.5097241660575736,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05309209191018133
+Logistic Regression,,5,Contract_Two year,0.48425971361607595,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05043975337202041
+Logistic Regression,,6,StreamingTV_Yes,0.471391326769527,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.04909940181977406
+Logistic Regression,,7,StreamingMovies_Yes,0.4554898874339014,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.04744313214505778
+Logistic Regression,,8,MultipleLines_Yes,0.3293890191308475,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.03430865798096015
+Logistic Regression,,9,MultipleLines_No phone service,0.3133708648346601,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.032640231453918485
+Logistic Regression,,10,Contract_One year,0.2658321861005941,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.027688675163859176
+Logistic Regression,,11,DeviceProtection_Yes,0.18030982500707998,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.018780796436681645
+Logistic Regression,,12,OnlineSecurity_No internet service,0.15313742668167254,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,13,StreamingMovies_No internet service,0.15313742668167254,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,14,InternetService_No,0.15313742668167254,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,15,DeviceProtection_No internet service,0.15313742668167254,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,16,StreamingTV_No internet service,0.15313742668167252,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,17,TechSupport_No internet service,0.15313742668167252,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,18,OnlineBackup_No internet service,0.15313742668167252,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01595056085952511
+Logistic Regression,,19,PhoneService_Yes,0.14651024973825463,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015260284214204677
+Logistic Regression,,20,PaymentMethod_Electronic check,0.13700528942887985,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01427026204152442
+Logistic Regression,,21,PaperlessBilling_Yes,0.12280727719441512,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.012791418736282858
+Logistic Regression,,22,Dependents_Yes,0.07894006608839092,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.008222276916113984
+Logistic Regression,,23,OnlineBackup_Yes,0.07625605200210384,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.007942714101465562
+Logistic Regression,,24,SeniorCitizen_1,0.06655004583142683,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.006931751298426387
+Logistic Regression,,25,PaymentMethod_Mailed check,0.040061661771166546,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.004172761604144017
+Logistic Regression,,26,gender_Male,0.025745245586454264,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.002681585523986774
+Logistic Regression,,27,OnlineSecurity_Yes,0.021442698146863556,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0022334387431946234
+Logistic Regression,,28,Partner_Yes,0.01532654167373511,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0015963892108565613
+Logistic Regression,,29,PaymentMethod_Credit card (automatic),0.014977178364462215,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0015600000612711626
+Logistic Regression,,30,TechSupport_Yes,0.007896675835407374,EXP-46,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0008225057141807194
+Random Forest,,1,tenure,0.06323531386351455,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.1619639016115073
+Random Forest,,2,InternetService_Fiber optic,0.053959204355434394,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.13820510615511103
+Random Forest,,3,Contract_Two year,0.03645075726765265,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.09336091659963032
+Random Forest,,4,TotalCharges,0.036225476952481066,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.09278390864992339
+Random Forest,,5,Contract_One year,0.020676418355156267,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.052958278903793024
+Random Forest,,6,MonthlyCharges,0.01958623393591077,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05016600175311451
+Random Forest,,7,PaymentMethod_Electronic check,0.017078279671069996,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.04374240656588166
+Random Forest,,8,OnlineSecurity_Yes,0.013363384654350451,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.03422748754003968
+Random Forest,,9,TechSupport_Yes,0.011689234163624359,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.029939504626757006
+Random Forest,,10,DeviceProtection_No internet service,0.010087742434899337,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.025837621787324766
+Random Forest,,11,TechSupport_No internet service,0.00990717305619086,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02537513145873536
+Random Forest,,12,OnlineSecurity_No internet service,0.00950395348659119,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02434236968831967
+Random Forest,,13,StreamingMovies_No internet service,0.00932692842296213,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.023888957374271987
+Random Forest,,14,MultipleLines_Yes,0.007956923899082263,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02037998012159442
+Random Forest,,15,StreamingTV_No internet service,0.007740004420611625,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.019824386689347558
+Random Forest,,16,PaperlessBilling_Yes,0.007598353893409686,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01946157877950669
+Random Forest,,17,InternetService_No,0.00722921481578248,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01851610699172022
+Random Forest,,18,SeniorCitizen_1,0.006605916258509451,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01691965937350083
+Random Forest,,19,StreamingTV_Yes,0.006237487851319523,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0159760078179509
+Random Forest,,20,OnlineBackup_No internet service,0.0061607227170743925,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015779390138834008
+Random Forest,,21,OnlineBackup_Yes,0.005945434025150604,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.01522797362191634
+Random Forest,,22,StreamingMovies_Yes,0.004555473844691905,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.011667884169405262
+Random Forest,,23,Dependents_Yes,0.004312841733114913,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.011046433257782253
+Random Forest,,24,gender_Male,0.003373527640246793,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.008640578585376285
+Random Forest,,25,Partner_Yes,0.0025601403918966478,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.006557258930346497
+Random Forest,,26,PaymentMethod_Credit card (automatic),0.0021813988454951598,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.005587192446768021
+Random Forest,,27,PaymentMethod_Mailed check,0.00209690363641065,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0053707758134870515
+Random Forest,,28,DeviceProtection_Yes,0.0017143102412688046,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.004390843632843292
+Random Forest,,29,MultipleLines_No phone service,0.001655230746471452,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.004239523984090241
+Random Forest,,30,PhoneService_Yes,0.001414457019095412,EXP-47,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.003622832931120405
+XGBoost,,1,tenure,0.0809990290165504,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.2034696286742216
+XGBoost,,2,InternetService_Fiber optic,0.0569908284793769,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.1431610088333985
+XGBoost,,3,Contract_Two year,0.05465410925933631,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.13729116819715545
+XGBoost,,4,Contract_One year,0.0312822478868492,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.07858103287054975
+XGBoost,,5,PaymentMethod_Electronic check,0.023512506545208787,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05906343611818252
+XGBoost,,6,InternetService_No,0.021778355943803066,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.05470724835621437
+XGBoost,,7,MonthlyCharges,0.01922919558353001,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.048303755397924426
+XGBoost,,8,OnlineSecurity_Yes,0.014256453771632201,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.03581222380496072
+XGBoost,,9,TotalCharges,0.012552959094742602,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.031533043751031706
+XGBoost,,10,PaperlessBilling_Yes,0.011371561580909467,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02856537220762147
+XGBoost,,11,TechSupport_Yes,0.010831412718316615,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.027208517812760583
+XGBoost,,12,MultipleLines_Yes,0.010317014551142442,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.025916349186341083
+XGBoost,,13,SeniorCitizen_1,0.009943019835080351,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02497687414661282
+XGBoost,,14,StreamingTV_Yes,0.009717060678951114,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.024409264557320554
+XGBoost,,15,StreamingMovies_Yes,0.007997243492372524,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.02008908234539318
+XGBoost,,16,PhoneService_Yes,0.00636759928642176,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.015995414736264847
+XGBoost,,17,OnlineSecurity_No internet service,0.004662442979592181,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.011712060666536054
+XGBoost,,18,Dependents_Yes,0.003966231698918426,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.009963177346853933
+XGBoost,,19,OnlineBackup_Yes,0.003938010359257761,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.009892285318009102
+XGBoost,,20,gender_Male,0.00121451228135797,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0030508558671449634
+XGBoost,,21,OnlineBackup_No internet service,0.0009176621863187809,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0023051681799852843
+XGBoost,,22,DeviceProtection_Yes,0.0006042812361339994,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0015179549708659067
+XGBoost,,23,PaymentMethod_Mailed check,0.0004339081403719767,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0010899776117336982
+XGBoost,,24,MultipleLines_No phone service,0.00032650960045155924,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0008201923895763332
+XGBoost,,25,Partner_Yes,0.000161593397791363,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0004059227504825549
+XGBoost,,26,PaymentMethod_Credit card (automatic),6.328974916168783e-05,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.00015898390285866272
+XGBoost,,27,StreamingTV_No internet service,0.0,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0
+XGBoost,,28,TechSupport_No internet service,0.0,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0
+XGBoost,,29,DeviceProtection_No internet service,0.0,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0
+XGBoost,,30,StreamingMovies_No internet service,0.0,EXP-48,feature_corruption,CORRUPTION_025,0.25,4748.0,Random Feature Swapping,0.0
+Logistic Regression,,1,MonthlyCharges,2.1869372732927177,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.22778805174864664
+Logistic Regression,,2,InternetService_Fiber optic,1.3584999391263979,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.1414992822214512
+Logistic Regression,,3,tenure,1.2200698149491471,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.1270806115651216
+Logistic Regression,,4,TotalCharges,0.5097241660575736,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.05309209191018134
+Logistic Regression,,5,Contract_Two year,0.48425971361607595,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.05043975337202042
+Logistic Regression,,6,StreamingTV_Yes,0.4713913267695269,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.04909940181977406
+Logistic Regression,,7,StreamingMovies_Yes,0.4554898874339014,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.047443132145057784
+Logistic Regression,,8,MultipleLines_Yes,0.3293890191308475,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.03430865798096016
+Logistic Regression,,9,MultipleLines_No phone service,0.3133708648346601,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.03264023145391849
+Logistic Regression,,10,Contract_One year,0.2658321861005941,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.027688675163859183
+Logistic Regression,,11,DeviceProtection_Yes,0.18030982500707995,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.018780796436681645
+Logistic Regression,,12,OnlineSecurity_No internet service,0.15313742668167254,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525117
+Logistic Regression,,13,TechSupport_No internet service,0.15313742668167254,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525117
+Logistic Regression,,14,InternetService_No,0.15313742668167254,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525117
+Logistic Regression,,15,StreamingTV_No internet service,0.15313742668167254,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525117
+Logistic Regression,,16,StreamingMovies_No internet service,0.15313742668167252,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,17,DeviceProtection_No internet service,0.15313742668167252,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,18,OnlineBackup_No internet service,0.15313742668167252,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015950560859525113
+Logistic Regression,,19,PhoneService_Yes,0.1465102497382546,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015260284214204677
+Logistic Regression,,20,PaymentMethod_Electronic check,0.13700528942887982,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.01427026204152442
+Logistic Regression,,21,PaperlessBilling_Yes,0.12280727719441512,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.012791418736282862
+Logistic Regression,,22,Dependents_Yes,0.07894006608839094,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.008222276916113987
+Logistic Regression,,23,OnlineBackup_Yes,0.07625605200210385,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.007942714101465565
+Logistic Regression,,24,SeniorCitizen_1,0.06655004583142683,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.006931751298426388
+Logistic Regression,,25,PaymentMethod_Mailed check,0.040061661771166546,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0041727616041440175
+Logistic Regression,,26,gender_Male,0.025745245586454264,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0026815855239867743
+Logistic Regression,,27,OnlineSecurity_Yes,0.021442698146863556,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.002233438743194624
+Logistic Regression,,28,Partner_Yes,0.01532654167373511,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0015963892108565617
+Logistic Regression,,29,PaymentMethod_Credit card (automatic),0.01497717836446222,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0015600000612711635
+Logistic Regression,,30,TechSupport_Yes,0.007896675835407374,EXP-49,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0008225057141807195
+Random Forest,,1,tenure,0.06295772591055997,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.1620859009585747
+Random Forest,,2,InternetService_Fiber optic,0.05320590233821216,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.1369796397832812
+Random Forest,,3,Contract_Two year,0.03729379370653584,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.09601360382162698
+Random Forest,,4,TotalCharges,0.035336158469545055,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.09097363348364687
+Random Forest,,5,Contract_One year,0.020806184513512932,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.05356593037007128
+Random Forest,,6,MonthlyCharges,0.019242859421444044,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.04954111923888284
+Random Forest,,7,PaymentMethod_Electronic check,0.017197256555532812,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.04427467451380342
+Random Forest,,8,OnlineSecurity_Yes,0.013298465174642754,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.03423715958642427
+Random Forest,,9,TechSupport_Yes,0.011639368886590042,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.029965783631579864
+Random Forest,,10,DeviceProtection_No internet service,0.010149486246477334,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0261300515343266
+Random Forest,,11,TechSupport_No internet service,0.009927722441918056,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.025559116267175174
+Random Forest,,12,OnlineSecurity_No internet service,0.009450502119423242,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.024330503181035426
+Random Forest,,13,StreamingMovies_No internet service,0.009138261011694852,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.023526632321176896
+Random Forest,,14,MultipleLines_Yes,0.007844783014829503,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.020196547832581242
+Random Forest,,15,StreamingTV_No internet service,0.00771215174563951,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.01985508602704399
+Random Forest,,16,PaperlessBilling_Yes,0.007582151400281385,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.019520397586546123
+Random Forest,,17,InternetService_No,0.0071265950388576535,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.018347558793358542
+Random Forest,,18,SeniorCitizen_1,0.006633389798600411,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.017077792222721072
+Random Forest,,19,OnlineBackup_No internet service,0.006096356544058286,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.015695189569143085
+Random Forest,,20,StreamingTV_Yes,0.006077224154948177,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.01564593285788881
+Random Forest,,21,OnlineBackup_Yes,0.005766093633759462,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.014844921224872933
+Random Forest,,22,StreamingMovies_Yes,0.0044951990052582574,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.011572978061349626
+Random Forest,,23,Dependents_Yes,0.004387754506531074,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.011296360090681837
+Random Forest,,24,gender_Male,0.003375201634431216,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.008689522849202474
+Random Forest,,25,Partner_Yes,0.0025317753432908597,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.006518105309664191
+Random Forest,,26,PaymentMethod_Credit card (automatic),0.002259573337787586,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0058173159042875155
+Random Forest,,27,PaymentMethod_Mailed check,0.0020875829722735596,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0053745233328064725
+Random Forest,,28,DeviceProtection_Yes,0.001789940867558772,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0046082378927249906
+Random Forest,,29,MultipleLines_No phone service,0.001575342727599858,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.004055750769719795
+Random Forest,,30,PhoneService_Yes,0.001437173345498459,EXP-50,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.003700030983801695
+XGBoost,,1,tenure,0.08052013167905261,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.20218212965578405
+XGBoost,,2,InternetService_Fiber optic,0.05608622926026753,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.14082979051006017
+XGBoost,,3,Contract_Two year,0.05605071916598041,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.14074062639249682
+XGBoost,,4,Contract_One year,0.03155430508917374,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.07923132351753445
+XGBoost,,5,PaymentMethod_Electronic check,0.02313595268290845,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0580932505636076
+XGBoost,,6,InternetService_No,0.02157761902508138,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.05418035063307097
+XGBoost,,7,MonthlyCharges,0.01984541916302903,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.04983088113027445
+XGBoost,,8,OnlineSecurity_Yes,0.01439482746597068,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.036144710799754724
+XGBoost,,9,TotalCharges,0.012263793898125052,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.030793789283228186
+XGBoost,,10,PaperlessBilling_Yes,0.011390233366275825,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.02860032132646299
+XGBoost,,11,TechSupport_Yes,0.01081393616905845,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.027153267127489538
+XGBoost,,12,MultipleLines_Yes,0.01039640024987213,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.02610485476664839
+XGBoost,,13,SeniorCitizen_1,0.009869174288599458,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.024781016051570164
+XGBoost,,14,StreamingTV_Yes,0.009596123429455667,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.02409539864068365
+XGBoost,,15,StreamingMovies_Yes,0.008017630999842918,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.020131881015840226
+XGBoost,,16,PhoneService_Yes,0.00644624840342418,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.016186215835928115
+XGBoost,,17,OnlineSecurity_No internet service,0.004601809232381131,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.011554918893836226
+XGBoost,,18,Dependents_Yes,0.004022864630003161,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.01010121718942197
+XGBoost,,19,OnlineBackup_Yes,0.003850529642600222,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.00966849242803918
+XGBoost,,20,gender_Male,0.0012769991222913054,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.003206482611609918
+XGBoost,,21,OnlineBackup_No internet service,0.0009245518613878031,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0023215047021741863
+XGBoost,,22,DeviceProtection_Yes,0.0006318770017759436,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0015866123817182892
+XGBoost,,23,PaymentMethod_Mailed check,0.0004343207015155865,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0010905581319219295
+XGBoost,,24,MultipleLines_No phone service,0.00033465281527668043,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0008402969229811255
+XGBoost,,25,Partner_Yes,0.000154312176240786,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0003874703601894045
+XGBoost,,26,PaymentMethod_Credit card (automatic),6.477191628514735e-05,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.00016263912767326133
+XGBoost,,27,StreamingTV_No internet service,0.0,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0
+XGBoost,,28,TechSupport_No internet service,0.0,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0
+XGBoost,,29,DeviceProtection_No internet service,0.0,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0
+XGBoost,,30,StreamingMovies_No internet service,0.0,EXP-51,feature_corruption,CORRUPTION_050,0.5,4951.0,Random Feature Swapping,0.0

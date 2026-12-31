@@ -1,0 +1,31 @@
+Model,Strategy,CorruptionSeed,CorruptionLevel,ConditionID,ExperimentID,ScenarioFamily,Feature,MeanAbsSHAP,Rank,RelativeImportance
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,MonthlyCharges,2.2781650029647516,1,0.23479438327158728
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,InternetService_Fiber optic,1.3626744089347342,2,0.14044123100365086
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,tenure,1.202556168486973,3,0.12393897437713843
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,TotalCharges,0.502963758204324,4,0.05183692369159407
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,Contract_Two year,0.47825874656816014,5,0.049290752556807205
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,StreamingTV_Yes,0.47538796344787687,6,0.04899488120799963
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,StreamingMovies_Yes,0.463517896699924,7,0.04777151722959982
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,MultipleLines_Yes,0.32930523496764386,8,0.03393916571087339
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,MultipleLines_No phone service,0.31872806430039974,9,0.032849051403813986
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,Contract_One year,0.2626621522932263,10,0.027070733672151844
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,DeviceProtection_Yes,0.17734603293363257,11,0.01827780357178945
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,TechSupport_No internet service,0.15848718661532757,12,0.016334155423056752
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,StreamingTV_No internet service,0.15848718661532757,13,0.016334155423056752
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,StreamingMovies_No internet service,0.15785598223573408,14,0.016269101643882674
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,DeviceProtection_No internet service,0.15722477785614053,15,0.016204047864708592
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,InternetService_No,0.15596236909695352,16,0.016073940306360435
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,OnlineBackup_No internet service,0.1559623690969535,17,0.016073940306360432
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,OnlineSecurity_No internet service,0.15533116471736,18,0.016008886527186357
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,PhoneService_Yes,0.14695405630857722,19,0.015145517104919003
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,PaymentMethod_Electronic check,0.1335645829647338,20,0.013765558615517298
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,PaperlessBilling_Yes,0.12138968701939315,21,0.01251077804380195
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,OnlineBackup_Yes,0.07831290587757272,22,0.008071158328655549
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,Dependents_Yes,0.07710739931672168,23,0.007946915278166879
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,SeniorCitizen_1,0.06795418783478192,24,0.007003558391348041
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,PaymentMethod_Mailed check,0.04057775023751275,25,0.0041820622427113634
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,gender_Male,0.025763092990170707,26,0.0026552201100111784
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,OnlineSecurity_Yes,0.02235045823864351,27,0.0023035039389817475
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,Partner_Yes,0.015283154231080174,28,0.001575126809279029
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,PaymentMethod_Credit card (automatic),0.015042198224104701,29,0.0015502931747618783
+Logistic Regression,Random Feature Swapping,4345.0,0.1,CORRUPTION_010,EXP-43,feature_corruption,TechSupport_Yes,0.007632838432068361,30,0.0007866627702281882

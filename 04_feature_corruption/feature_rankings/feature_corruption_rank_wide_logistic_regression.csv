@@ -1,0 +1,31 @@
+Feature,BASELINE,CORRUPTION_010,CORRUPTION_025,CORRUPTION_050
+Contract_One year,10,10,10,10
+Contract_Two year,5,5,5,5
+Dependents_Yes,22,22,22,22
+DeviceProtection_No internet service,17,16,15,17
+DeviceProtection_Yes,11,11,11,11
+InternetService_Fiber optic,2,2,2,2
+InternetService_No,14,17,14,14
+MonthlyCharges,1,1,1,1
+MultipleLines_No phone service,9,9,9,9
+MultipleLines_Yes,8,8,8,8
+OnlineBackup_No internet service,18,15,18,18
+OnlineBackup_Yes,23,23,23,23
+OnlineSecurity_No internet service,12,12,12,12
+OnlineSecurity_Yes,27,27,27,27
+PaperlessBilling_Yes,21,21,21,21
+Partner_Yes,28,28,28,28
+PaymentMethod_Credit card (automatic),29,29,29,29
+PaymentMethod_Electronic check,20,20,20,20
+PaymentMethod_Mailed check,25,25,25,25
+PhoneService_Yes,19,19,19,19
+SeniorCitizen_1,24,24,24,24
+StreamingMovies_No internet service,16,13,13,16
+StreamingMovies_Yes,7,7,7,7
+StreamingTV_No internet service,13,18,16,15
+StreamingTV_Yes,6,6,6,6
+TechSupport_No internet service,15,14,17,13
+TechSupport_Yes,30,30,30,30
+TotalCharges,4,4,4,4
+gender_Male,26,26,26,26
+tenure,3,3,3,3

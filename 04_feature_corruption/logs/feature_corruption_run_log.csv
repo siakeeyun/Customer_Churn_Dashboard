@@ -1,0 +1,10 @@
+ExperimentID,ConditionID,CorruptionLevel,CorruptionSeed,Strategy,Model,Status,Error,Traceback
+EXP-43,CORRUPTION_010,0.1,4345,Random Feature Swapping,Logistic Regression,success,,
+EXP-44,CORRUPTION_010,0.1,4345,Random Feature Swapping,Random Forest,success,,
+EXP-45,CORRUPTION_010,0.1,4345,Random Feature Swapping,XGBoost,success,,
+EXP-46,CORRUPTION_025,0.25,4748,Random Feature Swapping,Logistic Regression,success,,
+EXP-47,CORRUPTION_025,0.25,4748,Random Feature Swapping,Random Forest,success,,
+EXP-48,CORRUPTION_025,0.25,4748,Random Feature Swapping,XGBoost,success,,
+EXP-49,CORRUPTION_050,0.5,4951,Random Feature Swapping,Logistic Regression,success,,
+EXP-50,CORRUPTION_050,0.5,4951,Random Feature Swapping,Random Forest,success,,
+EXP-51,CORRUPTION_050,0.5,4951,Random Feature Swapping,XGBoost,success,,

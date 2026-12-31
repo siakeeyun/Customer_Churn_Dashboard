@@ -1,0 +1,41 @@
+2026-10-18 14:51:56,726 - ERROR - Baseline failed for Logistic Regression
+Traceback (most recent call last):
+  File "d:\Download\04_feature_corruption.py", line 564, in main
+    process_run("BASELINE", "BASELINE", 0.0, np.nan, "Clean test data",
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                model_name, models[model_name], X_test)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Download\04_feature_corruption.py", line 543, in process_run
+    save_confusion_matrix(y_test, y_pred, experiment_id, model_name)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Download\04_feature_corruption.py", line 401, in save_confusion_matrix
+    subset = df[df["Model"] == model_name]
+             ^^
+NameError: name 'df' is not defined
+2026-10-18 14:55:03,244 - INFO - BASELINE | Logistic Regression | strategy=Clean test data | F1=0.5992 | Recall=0.5695 | ROC-AUC=0.8346 | AUPRC=0.6149
+2026-10-18 14:55:11,838 - INFO - BASELINE | Random Forest | strategy=Clean test data | F1=0.5757 | Recall=0.5187 | ROC-AUC=0.8386 | AUPRC=0.6484
+2026-10-18 14:55:12,326 - INFO - BASELINE | XGBoost | strategy=Clean test data | F1=0.5820 | Recall=0.5267 | ROC-AUC=0.8424 | AUPRC=0.6560
+2026-10-18 14:55:12,806 - INFO - Corruption level 10% | seed 4345 | strategy=Random Feature Swapping | experiments EXP-43-EXP-45
+2026-10-18 14:55:13,153 - INFO - EXP-43 | Logistic Regression | strategy=Random Feature Swapping | F1=0.5234 | Recall=0.5080 | ROC-AUC=0.7771 | AUPRC=0.5025
+2026-10-18 14:55:21,497 - INFO - EXP-44 | Random Forest | strategy=Random Feature Swapping | F1=0.5498 | Recall=0.4652 | ROC-AUC=0.8330 | AUPRC=0.6374
+2026-10-18 14:55:21,885 - INFO - EXP-45 | XGBoost | strategy=Random Feature Swapping | F1=0.5516 | Recall=0.4786 | ROC-AUC=0.8326 | AUPRC=0.6356
+2026-10-18 14:55:23,135 - INFO - Corruption level 25% | seed 4748 | strategy=Random Feature Swapping | experiments EXP-46-EXP-48
+2026-10-18 14:55:23,471 - INFO - EXP-46 | Logistic Regression | strategy=Random Feature Swapping | F1=0.4415 | Recall=0.4385 | ROC-AUC=0.6993 | AUPRC=0.4066
+2026-10-18 14:55:32,008 - INFO - EXP-47 | Random Forest | strategy=Random Feature Swapping | F1=0.4218 | Recall=0.3209 | ROC-AUC=0.7890 | AUPRC=0.5638
+2026-10-18 14:55:32,407 - INFO - EXP-48 | XGBoost | strategy=Random Feature Swapping | F1=0.4598 | Recall=0.3743 | ROC-AUC=0.7835 | AUPRC=0.5568
+2026-10-18 14:55:34,735 - INFO - Corruption level 50% | seed 4951 | strategy=Random Feature Swapping | experiments EXP-49-EXP-51
+2026-10-18 14:55:35,074 - INFO - EXP-49 | Logistic Regression | strategy=Random Feature Swapping | F1=0.3928 | Recall=0.4064 | ROC-AUC=0.6319 | AUPRC=0.3619
+2026-10-18 14:55:43,219 - INFO - EXP-50 | Random Forest | strategy=Random Feature Swapping | F1=0.3301 | Recall=0.2299 | ROC-AUC=0.7692 | AUPRC=0.5102
+2026-10-18 14:55:43,621 - INFO - EXP-51 | XGBoost | strategy=Random Feature Swapping | F1=0.3761 | Recall=0.2781 | ROC-AUC=0.7517 | AUPRC=0.5013
+2026-10-19 18:00:15,446 - INFO - Corruption level 10% | seed 4345 | strategy=Random Feature Swapping | experiments EXP-43-EXP-45
+2026-10-19 18:00:15,919 - INFO - EXP-43 | Logistic Regression | strategy=Random Feature Swapping | F1=0.5234 | Recall=0.5080 | ROC-AUC=0.7771 | AUPRC=0.5025
+2026-10-19 18:03:03,096 - INFO - EXP-44 | Random Forest | strategy=Random Feature Swapping | F1=0.5498 | Recall=0.4652 | ROC-AUC=0.8330 | AUPRC=0.6374
+2026-10-19 18:03:05,937 - INFO - EXP-45 | XGBoost | strategy=Random Feature Swapping | F1=0.5516 | Recall=0.4786 | ROC-AUC=0.8326 | AUPRC=0.6356
+2026-10-19 18:03:07,128 - INFO - Corruption level 25% | seed 4748 | strategy=Random Feature Swapping | experiments EXP-46-EXP-48
+2026-10-19 18:03:07,464 - INFO - EXP-46 | Logistic Regression | strategy=Random Feature Swapping | F1=0.4415 | Recall=0.4385 | ROC-AUC=0.6993 | AUPRC=0.4066
+2026-10-19 18:05:51,701 - INFO - EXP-47 | Random Forest | strategy=Random Feature Swapping | F1=0.4218 | Recall=0.3209 | ROC-AUC=0.7890 | AUPRC=0.5638
+2026-10-19 18:05:54,544 - INFO - EXP-48 | XGBoost | strategy=Random Feature Swapping | F1=0.4598 | Recall=0.3743 | ROC-AUC=0.7835 | AUPRC=0.5568
+2026-10-19 18:05:56,845 - INFO - Corruption level 50% | seed 4951 | strategy=Random Feature Swapping | experiments EXP-49-EXP-51
+2026-10-19 18:05:57,185 - INFO - EXP-49 | Logistic Regression | strategy=Random Feature Swapping | F1=0.3928 | Recall=0.4064 | ROC-AUC=0.6319 | AUPRC=0.3619
+2026-10-19 18:08:36,692 - INFO - EXP-50 | Random Forest | strategy=Random Feature Swapping | F1=0.3301 | Recall=0.2299 | ROC-AUC=0.7692 | AUPRC=0.5102
+2026-10-19 18:08:39,556 - INFO - EXP-51 | XGBoost | strategy=Random Feature Swapping | F1=0.3761 | Recall=0.2781 | ROC-AUC=0.7517 | AUPRC=0.5013

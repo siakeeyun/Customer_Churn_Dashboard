@@ -1,0 +1,91 @@
+Model,Feature,BASELINE,CORRUPTION_010,CORRUPTION_025,CORRUPTION_050
+Logistic Regression,Contract_One year,10,10,10,10
+Logistic Regression,Contract_Two year,5,5,5,5
+Logistic Regression,Dependents_Yes,22,22,22,22
+Logistic Regression,DeviceProtection_No internet service,17,16,15,17
+Logistic Regression,DeviceProtection_Yes,11,11,11,11
+Logistic Regression,InternetService_Fiber optic,2,2,2,2
+Logistic Regression,InternetService_No,14,17,14,14
+Logistic Regression,MonthlyCharges,1,1,1,1
+Logistic Regression,MultipleLines_No phone service,9,9,9,9
+Logistic Regression,MultipleLines_Yes,8,8,8,8
+Logistic Regression,OnlineBackup_No internet service,18,15,18,18
+Logistic Regression,OnlineBackup_Yes,23,23,23,23
+Logistic Regression,OnlineSecurity_No internet service,12,12,12,12
+Logistic Regression,OnlineSecurity_Yes,27,27,27,27
+Logistic Regression,PaperlessBilling_Yes,21,21,21,21
+Logistic Regression,Partner_Yes,28,28,28,28
+Logistic Regression,PaymentMethod_Credit card (automatic),29,29,29,29
+Logistic Regression,PaymentMethod_Electronic check,20,20,20,20
+Logistic Regression,PaymentMethod_Mailed check,25,25,25,25
+Logistic Regression,PhoneService_Yes,19,19,19,19
+Logistic Regression,SeniorCitizen_1,24,24,24,24
+Logistic Regression,StreamingMovies_No internet service,16,13,13,16
+Logistic Regression,StreamingMovies_Yes,7,7,7,7
+Logistic Regression,StreamingTV_No internet service,13,18,16,15
+Logistic Regression,StreamingTV_Yes,6,6,6,6
+Logistic Regression,TechSupport_No internet service,15,14,17,13
+Logistic Regression,TechSupport_Yes,30,30,30,30
+Logistic Regression,TotalCharges,4,4,4,4
+Logistic Regression,gender_Male,26,26,26,26
+Logistic Regression,tenure,3,3,3,3
+Random Forest,Contract_One year,5,5,5,5
+Random Forest,Contract_Two year,4,4,3,3
+Random Forest,Dependents_Yes,23,23,23,23
+Random Forest,DeviceProtection_No internet service,10,10,10,10
+Random Forest,DeviceProtection_Yes,29,29,28,28
+Random Forest,InternetService_Fiber optic,2,2,2,2
+Random Forest,InternetService_No,17,17,17,17
+Random Forest,MonthlyCharges,6,6,6,6
+Random Forest,MultipleLines_No phone service,28,28,29,29
+Random Forest,MultipleLines_Yes,14,14,14,14
+Random Forest,OnlineBackup_No internet service,20,20,20,19
+Random Forest,OnlineBackup_Yes,21,21,21,21
+Random Forest,OnlineSecurity_No internet service,12,12,12,12
+Random Forest,OnlineSecurity_Yes,8,8,8,8
+Random Forest,PaperlessBilling_Yes,16,16,16,16
+Random Forest,Partner_Yes,25,25,25,25
+Random Forest,PaymentMethod_Credit card (automatic),26,26,26,26
+Random Forest,PaymentMethod_Electronic check,7,7,7,7
+Random Forest,PaymentMethod_Mailed check,27,27,27,27
+Random Forest,PhoneService_Yes,30,30,30,30
+Random Forest,SeniorCitizen_1,18,18,18,18
+Random Forest,StreamingMovies_No internet service,13,13,13,13
+Random Forest,StreamingMovies_Yes,22,22,22,22
+Random Forest,StreamingTV_No internet service,15,15,15,15
+Random Forest,StreamingTV_Yes,19,19,19,20
+Random Forest,TechSupport_No internet service,11,11,11,11
+Random Forest,TechSupport_Yes,9,9,9,9
+Random Forest,TotalCharges,3,3,4,4
+Random Forest,gender_Male,24,24,24,24
+Random Forest,tenure,1,1,1,1
+XGBoost,Contract_One year,4,4,4,4
+XGBoost,Contract_Two year,3,3,3,3
+XGBoost,Dependents_Yes,19,19,18,18
+XGBoost,DeviceProtection_No internet service,29,29,29,29
+XGBoost,DeviceProtection_Yes,22,22,22,22
+XGBoost,InternetService_Fiber optic,2,2,2,2
+XGBoost,InternetService_No,6,6,6,6
+XGBoost,MonthlyCharges,7,7,7,7
+XGBoost,MultipleLines_No phone service,24,24,24,24
+XGBoost,MultipleLines_Yes,12,12,12,12
+XGBoost,OnlineBackup_No internet service,21,21,21,21
+XGBoost,OnlineBackup_Yes,18,18,19,19
+XGBoost,OnlineSecurity_No internet service,17,17,17,17
+XGBoost,OnlineSecurity_Yes,8,8,8,8
+XGBoost,PaperlessBilling_Yes,10,10,10,10
+XGBoost,Partner_Yes,25,25,25,25
+XGBoost,PaymentMethod_Credit card (automatic),26,26,26,26
+XGBoost,PaymentMethod_Electronic check,5,5,5,5
+XGBoost,PaymentMethod_Mailed check,23,23,23,23
+XGBoost,PhoneService_Yes,16,16,16,16
+XGBoost,SeniorCitizen_1,13,13,13,13
+XGBoost,StreamingMovies_No internet service,30,30,30,30
+XGBoost,StreamingMovies_Yes,15,15,15,15
+XGBoost,StreamingTV_No internet service,27,27,27,27
+XGBoost,StreamingTV_Yes,14,14,14,14
+XGBoost,TechSupport_No internet service,28,28,28,28
+XGBoost,TechSupport_Yes,11,11,11,11
+XGBoost,TotalCharges,9,9,9,9
+XGBoost,gender_Male,20,20,20,20
+XGBoost,tenure,1,1,1,1
