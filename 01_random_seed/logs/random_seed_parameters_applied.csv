@@ -1,0 +1,10 @@
+ExperimentID,Seed,Model,RandomStateParametersSet
+SEED_1,1,Logistic Regression,classifier__random_state
+SEED_1,1,Random Forest,classifier__random_state
+SEED_1,1,XGBoost,classifier__random_state
+SEED_21,21,Logistic Regression,classifier__random_state
+SEED_21,21,Random Forest,classifier__random_state
+SEED_21,21,XGBoost,classifier__random_state
+SEED_84,84,Logistic Regression,classifier__random_state
+SEED_84,84,Random Forest,classifier__random_state
+SEED_84,84,XGBoost,classifier__random_state

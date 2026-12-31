@@ -1,0 +1,36 @@
+Model,Feature,SeedsInTopK,Seeds,BestRank,WorstRank,MeanRank,NumberOfSeeds
+Logistic Regression,Contract_One year,4,"1, 21, 42, 84",10,10,10.0,4
+Logistic Regression,Contract_Two year,4,"1, 21, 42, 84",5,5,5.0,4
+Logistic Regression,InternetService_Fiber optic,4,"1, 21, 42, 84",2,2,2.0,4
+Logistic Regression,MonthlyCharges,4,"1, 21, 42, 84",1,1,1.0,4
+Logistic Regression,MultipleLines_No phone service,4,"1, 21, 42, 84",9,9,9.0,4
+Logistic Regression,MultipleLines_Yes,4,"1, 21, 42, 84",8,8,8.0,4
+Logistic Regression,StreamingMovies_Yes,4,"1, 21, 42, 84",7,7,7.0,4
+Logistic Regression,StreamingTV_Yes,4,"1, 21, 42, 84",6,6,6.0,4
+Logistic Regression,TotalCharges,4,"1, 21, 42, 84",4,4,4.0,4
+Logistic Regression,tenure,4,"1, 21, 42, 84",3,3,3.0,4
+Random Forest,Contract_One year,4,"1, 21, 42, 84",5,6,5.25,4
+Random Forest,Contract_Two year,4,"1, 21, 42, 84",4,4,4.0,4
+Random Forest,DeviceProtection_No internet service,1,42,10,10,10.0,4
+Random Forest,InternetService_Fiber optic,4,"1, 21, 42, 84",2,2,2.0,4
+Random Forest,InternetService_No,1,21,10,10,10.0,4
+Random Forest,MonthlyCharges,4,"1, 21, 42, 84",5,6,5.75,4
+Random Forest,OnlineBackup_No internet service,1,1,10,10,10.0,4
+Random Forest,OnlineSecurity_Yes,4,"1, 21, 42, 84",8,8,8.0,4
+Random Forest,PaymentMethod_Electronic check,4,"1, 21, 42, 84",7,7,7.0,4
+Random Forest,TechSupport_No internet service,1,84,10,10,10.0,4
+Random Forest,TechSupport_Yes,4,"1, 21, 42, 84",9,9,9.0,4
+Random Forest,TotalCharges,4,"1, 21, 42, 84",3,3,3.0,4
+Random Forest,tenure,4,"1, 21, 42, 84",1,1,1.0,4
+XGBoost,Contract_One year,4,"1, 21, 42, 84",4,4,4.0,4
+XGBoost,Contract_Two year,4,"1, 21, 42, 84",3,3,3.0,4
+XGBoost,InternetService_Fiber optic,4,"1, 21, 42, 84",2,2,2.0,4
+XGBoost,InternetService_No,4,"1, 21, 42, 84",5,7,5.75,4
+XGBoost,MonthlyCharges,4,"1, 21, 42, 84",5,7,6.25,4
+XGBoost,MultipleLines_Yes,1,1,10,10,10.0,4
+XGBoost,OnlineSecurity_Yes,4,"1, 21, 42, 84",8,9,8.5,4
+XGBoost,PaperlessBilling_Yes,1,42,10,10,10.0,4
+XGBoost,PaymentMethod_Electronic check,4,"1, 21, 42, 84",5,7,6.0,4
+XGBoost,TechSupport_Yes,2,"21, 84",9,10,9.5,4
+XGBoost,TotalCharges,4,"1, 21, 42, 84",8,10,8.75,4
+XGBoost,tenure,4,"1, 21, 42, 84",1,1,1.0,4

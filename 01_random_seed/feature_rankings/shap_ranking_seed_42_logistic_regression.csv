@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,RelativeImportance,Seed,ScenarioFamily
+Logistic Regression,raw_log_odds,1,MonthlyCharges,2.1869372732927186,BASELINE_SEED_42,0.2277880517486471,42,random_seed
+Logistic Regression,raw_log_odds,2,InternetService_Fiber optic,1.358499939126376,BASELINE_SEED_42,0.14149928222144914,42,random_seed
+Logistic Regression,raw_log_odds,3,tenure,1.220069814949146,BASELINE_SEED_42,0.12708061156512168,42,random_seed
+Logistic Regression,raw_log_odds,4,TotalCharges,0.5097241660575724,BASELINE_SEED_42,0.0530920919101813,42,random_seed
+Logistic Regression,raw_log_odds,5,Contract_Two year,0.4842597136160784,BASELINE_SEED_42,0.05043975337202076,42,random_seed
+Logistic Regression,raw_log_odds,6,StreamingTV_Yes,0.4713913267695241,BASELINE_SEED_42,0.049099401819773854,42,random_seed
+Logistic Regression,raw_log_odds,7,StreamingMovies_Yes,0.4554898874339053,BASELINE_SEED_42,0.04744313214505827,42,random_seed
+Logistic Regression,raw_log_odds,8,MultipleLines_Yes,0.3293890191308555,BASELINE_SEED_42,0.03430865798096105,42,random_seed
+Logistic Regression,raw_log_odds,9,MultipleLines_No phone service,0.313370864834655,BASELINE_SEED_42,0.03264023145391801,42,random_seed
+Logistic Regression,raw_log_odds,10,Contract_One year,0.2658321861005979,BASELINE_SEED_42,0.02768867516385962,42,random_seed
+Logistic Regression,raw_log_odds,11,DeviceProtection_Yes,0.1803098250070768,BASELINE_SEED_42,0.018780796436681346,42,random_seed
+Logistic Regression,raw_log_odds,12,OnlineSecurity_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,13,StreamingTV_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,14,InternetService_No,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,15,TechSupport_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,16,StreamingMovies_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,17,DeviceProtection_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,18,OnlineBackup_No internet service,0.1531374266816732,BASELINE_SEED_42,0.01595056085952521,42,random_seed
+Logistic Regression,raw_log_odds,19,PhoneService_Yes,0.1465102497382513,BASELINE_SEED_42,0.015260284214204358,42,random_seed
+Logistic Regression,raw_log_odds,20,PaymentMethod_Electronic check,0.1370052894288793,BASELINE_SEED_42,0.014270262041524389,42,random_seed
+Logistic Regression,raw_log_odds,21,PaperlessBilling_Yes,0.1228072771944149,BASELINE_SEED_42,0.01279141873628286,42,random_seed
+Logistic Regression,raw_log_odds,22,Dependents_Yes,0.0789400660883914,BASELINE_SEED_42,0.008222276916114048,42,random_seed
+Logistic Regression,raw_log_odds,23,OnlineBackup_Yes,0.0762560520021048,BASELINE_SEED_42,0.007942714101465676,42,random_seed
+Logistic Regression,raw_log_odds,24,SeniorCitizen_1,0.0665500458314263,BASELINE_SEED_42,0.006931751298426344,42,random_seed
+Logistic Regression,raw_log_odds,25,PaymentMethod_Mailed check,0.0400616617711658,BASELINE_SEED_42,0.004172761604143946,42,random_seed
+Logistic Regression,raw_log_odds,26,gender_Male,0.0257452455864541,BASELINE_SEED_42,0.0026815855239867618,42,random_seed
+Logistic Regression,raw_log_odds,27,OnlineSecurity_Yes,0.021442698146863,BASELINE_SEED_42,0.0022334387431945696,42,random_seed
+Logistic Regression,raw_log_odds,28,Partner_Yes,0.015326541673735,BASELINE_SEED_42,0.0015963892108565528,42,random_seed
+Logistic Regression,raw_log_odds,29,PaymentMethod_Credit card (automatic),0.0149771783644621,BASELINE_SEED_42,0.0015600000612711535,42,random_seed
+Logistic Regression,raw_log_odds,30,TechSupport_Yes,0.0078966758354074,BASELINE_SEED_42,0.0008225057141807236,42,random_seed

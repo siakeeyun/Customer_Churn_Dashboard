@@ -1,0 +1,13 @@
+Seed,Model,BaselineSeed,TopK,JaccardSimilarity,SpearmanRankCorrelation
+1,Logistic Regression,42,10,1.0,1.0
+1,Random Forest,42,10,0.8181818181818182,0.9452725250278088
+1,XGBoost,42,10,1.0,0.979688110157505
+21,Logistic Regression,42,10,1.0,1.0
+21,Random Forest,42,10,0.8181818181818182,0.9377085650723025
+21,XGBoost,42,10,1.0,0.976415216526947
+42,Logistic Regression,42,10,1.0,1.0
+42,Random Forest,42,10,1.0,1.0
+42,XGBoost,42,10,1.0,1.0
+84,Logistic Regression,42,10,1.0,1.0
+84,Random Forest,42,10,1.0,0.9457174638487208
+84,XGBoost,42,10,1.0,0.9703783008305358

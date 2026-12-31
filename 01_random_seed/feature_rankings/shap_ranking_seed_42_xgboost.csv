@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,RelativeImportance,Seed,ScenarioFamily
+XGBoost,probability,1,tenure,0.0807758291779965,BASELINE_SEED_42,0.2030391535895017,42,random_seed
+XGBoost,probability,2,InternetService_Fiber optic,0.0577828100460502,BASELINE_SEED_42,0.145243607687643,42,random_seed
+XGBoost,probability,3,Contract_Two year,0.0530427385827147,BASELINE_SEED_42,0.13332890365224875,42,random_seed
+XGBoost,probability,4,Contract_One year,0.0311115243719792,BASELINE_SEED_42,0.07820232413146846,42,random_seed
+XGBoost,probability,5,PaymentMethod_Electronic check,0.0239345917833792,BASELINE_SEED_42,0.060162294917442155,42,random_seed
+XGBoost,probability,6,InternetService_No,0.0216891646545965,BASELINE_SEED_42,0.05451816067190803,42,random_seed
+XGBoost,probability,7,MonthlyCharges,0.0189413567848997,BASELINE_SEED_42,0.0476112357939176,42,random_seed
+XGBoost,probability,8,OnlineSecurity_Yes,0.0143007670564719,BASELINE_SEED_42,0.03594659031513396,42,random_seed
+XGBoost,probability,9,TotalCharges,0.0132099687327569,BASELINE_SEED_42,0.033204745748043205,42,random_seed
+XGBoost,probability,10,PaperlessBilling_Yes,0.0112236182207693,BASELINE_SEED_42,0.02821182978803103,42,random_seed
+XGBoost,probability,11,TechSupport_Yes,0.0107859901488776,BASELINE_SEED_42,0.027111802289605785,42,random_seed
+XGBoost,probability,12,MultipleLines_Yes,0.0103872830256417,BASELINE_SEED_42,0.026109606983711307,42,random_seed
+XGBoost,probability,13,SeniorCitizen_1,0.0099919270040192,BASELINE_SEED_42,0.025115835049537072,42,random_seed
+XGBoost,probability,14,StreamingTV_Yes,0.0097899182051323,BASELINE_SEED_42,0.024608063158353555,42,random_seed
+XGBoost,probability,15,StreamingMovies_Yes,0.0080446454132686,BASELINE_SEED_42,0.02022112322782146,42,random_seed
+XGBoost,probability,16,PhoneService_Yes,0.0065967232904388,BASELINE_SEED_42,0.016581607728264582,42,random_seed
+XGBoost,probability,17,OnlineSecurity_No internet service,0.0046397437485831,BASELINE_SEED_42,0.011662519013065243,42,random_seed
+XGBoost,probability,18,OnlineBackup_Yes,0.0040119521504405,BASELINE_SEED_42,0.010084494051704697,42,random_seed
+XGBoost,probability,19,Dependents_Yes,0.0038588691002314,BASELINE_SEED_42,0.009699702545883527,42,random_seed
+XGBoost,probability,20,gender_Male,0.0011972539747354,BASELINE_SEED_42,0.003009432848114425,42,random_seed
+XGBoost,probability,21,OnlineBackup_No internet service,0.0009067374800791,BASELINE_SEED_42,0.0022791868849461245,42,random_seed
+XGBoost,probability,22,DeviceProtection_Yes,0.0006108371427443,BASELINE_SEED_42,0.001535408026212087,42,random_seed
+XGBoost,probability,23,PaymentMethod_Mailed check,0.0004244669965617,BASELINE_SEED_42,0.0010669456517574448,42,random_seed
+XGBoost,probability,24,MultipleLines_No phone service,0.0003458693752891,BASELINE_SEED_42,0.0008693816693169646,42,random_seed
+XGBoost,probability,25,Partner_Yes,0.0001700805443719,BASELINE_SEED_42,0.00042751662375654237,42,random_seed
+XGBoost,probability,26,PaymentMethod_Credit card (automatic),5.908943332447188e-05,BASELINE_SEED_42,0.0001485279526112522,42,random_seed
+XGBoost,probability,27,StreamingTV_No internet service,0.0,BASELINE_SEED_42,0.0,42,random_seed
+XGBoost,probability,28,TechSupport_No internet service,0.0,BASELINE_SEED_42,0.0,42,random_seed
+XGBoost,probability,29,DeviceProtection_No internet service,0.0,BASELINE_SEED_42,0.0,42,random_seed
+XGBoost,probability,30,StreamingMovies_No internet service,0.0,BASELINE_SEED_42,0.0,42,random_seed
