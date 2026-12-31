@@ -1,0 +1,99 @@
+Condition,Model,Feature,NumberOfExperimentsInTopK
+Mild,Logistic Regression,Contract_One year,3
+Mild,Logistic Regression,Contract_Two year,3
+Mild,Logistic Regression,InternetService_Fiber optic,3
+Mild,Logistic Regression,MonthlyCharges,3
+Mild,Logistic Regression,MultipleLines_No phone service,3
+Mild,Logistic Regression,MultipleLines_Yes,3
+Mild,Logistic Regression,StreamingMovies_Yes,3
+Mild,Logistic Regression,StreamingTV_Yes,3
+Mild,Logistic Regression,TotalCharges,3
+Mild,Logistic Regression,tenure,3
+Mild,Random Forest,Contract_One year,3
+Mild,Random Forest,Contract_Two year,3
+Mild,Random Forest,InternetService_Fiber optic,3
+Mild,Random Forest,MonthlyCharges,3
+Mild,Random Forest,MultipleLines_Yes,1
+Mild,Random Forest,OnlineSecurity_Yes,3
+Mild,Random Forest,PaperlessBilling_Yes,2
+Mild,Random Forest,PaymentMethod_Electronic check,3
+Mild,Random Forest,TechSupport_Yes,3
+Mild,Random Forest,TotalCharges,3
+Mild,Random Forest,tenure,3
+Mild,XGBoost,Contract_One year,3
+Mild,XGBoost,Contract_Two year,3
+Mild,XGBoost,InternetService_Fiber optic,3
+Mild,XGBoost,InternetService_No,3
+Mild,XGBoost,MonthlyCharges,3
+Mild,XGBoost,MultipleLines_Yes,2
+Mild,XGBoost,OnlineSecurity_Yes,3
+Mild,XGBoost,PaperlessBilling_Yes,1
+Mild,XGBoost,PaymentMethod_Electronic check,3
+Mild,XGBoost,TotalCharges,3
+Mild,XGBoost,tenure,3
+Moderate,Logistic Regression,Contract_One year,3
+Moderate,Logistic Regression,Contract_Two year,3
+Moderate,Logistic Regression,InternetService_Fiber optic,3
+Moderate,Logistic Regression,MonthlyCharges,3
+Moderate,Logistic Regression,MultipleLines_No phone service,3
+Moderate,Logistic Regression,MultipleLines_Yes,3
+Moderate,Logistic Regression,StreamingMovies_Yes,3
+Moderate,Logistic Regression,StreamingTV_Yes,3
+Moderate,Logistic Regression,TotalCharges,3
+Moderate,Logistic Regression,tenure,3
+Moderate,Random Forest,Contract_One year,3
+Moderate,Random Forest,Contract_Two year,3
+Moderate,Random Forest,InternetService_Fiber optic,3
+Moderate,Random Forest,MonthlyCharges,3
+Moderate,Random Forest,MultipleLines_Yes,1
+Moderate,Random Forest,OnlineSecurity_Yes,3
+Moderate,Random Forest,PaperlessBilling_Yes,2
+Moderate,Random Forest,PaymentMethod_Electronic check,3
+Moderate,Random Forest,TechSupport_Yes,3
+Moderate,Random Forest,TotalCharges,3
+Moderate,Random Forest,tenure,3
+Moderate,XGBoost,Contract_One year,3
+Moderate,XGBoost,Contract_Two year,3
+Moderate,XGBoost,InternetService_Fiber optic,3
+Moderate,XGBoost,InternetService_No,3
+Moderate,XGBoost,MonthlyCharges,3
+Moderate,XGBoost,OnlineSecurity_Yes,2
+Moderate,XGBoost,PaperlessBilling_Yes,3
+Moderate,XGBoost,PaymentMethod_Electronic check,3
+Moderate,XGBoost,SeniorCitizen_1,1
+Moderate,XGBoost,TechSupport_Yes,2
+Moderate,XGBoost,TotalCharges,1
+Moderate,XGBoost,tenure,3
+Severe,Logistic Regression,Contract_One year,3
+Severe,Logistic Regression,Contract_Two year,3
+Severe,Logistic Regression,InternetService_Fiber optic,3
+Severe,Logistic Regression,MonthlyCharges,3
+Severe,Logistic Regression,MultipleLines_No phone service,3
+Severe,Logistic Regression,MultipleLines_Yes,3
+Severe,Logistic Regression,StreamingMovies_Yes,3
+Severe,Logistic Regression,StreamingTV_Yes,3
+Severe,Logistic Regression,TotalCharges,3
+Severe,Logistic Regression,tenure,3
+Severe,Random Forest,Contract_One year,3
+Severe,Random Forest,Contract_Two year,3
+Severe,Random Forest,InternetService_Fiber optic,3
+Severe,Random Forest,MonthlyCharges,3
+Severe,Random Forest,MultipleLines_Yes,1
+Severe,Random Forest,OnlineSecurity_Yes,3
+Severe,Random Forest,PaperlessBilling_Yes,2
+Severe,Random Forest,PaymentMethod_Electronic check,3
+Severe,Random Forest,TechSupport_Yes,3
+Severe,Random Forest,TotalCharges,3
+Severe,Random Forest,tenure,3
+Severe,XGBoost,Contract_One year,3
+Severe,XGBoost,Contract_Two year,3
+Severe,XGBoost,InternetService_Fiber optic,3
+Severe,XGBoost,InternetService_No,3
+Severe,XGBoost,MonthlyCharges,3
+Severe,XGBoost,MultipleLines_Yes,1
+Severe,XGBoost,OnlineSecurity_Yes,3
+Severe,XGBoost,PaperlessBilling_Yes,2
+Severe,XGBoost,PaymentMethod_Electronic check,3
+Severe,XGBoost,TechSupport_Yes,1
+Severe,XGBoost,TotalCharges,2
+Severe,XGBoost,tenure,3

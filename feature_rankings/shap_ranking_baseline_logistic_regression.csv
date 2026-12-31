@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,Condition,Reduction,ReductionPercent,SamplingSeed,ModelRandomState,RelativeImportance
+Logistic Regression,raw_log_odds,1,MonthlyCharges,2.1869372732927186,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.22778805174864705
+Logistic Regression,raw_log_odds,2,InternetService_Fiber optic,1.358499939126376,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.1414992822214491
+Logistic Regression,raw_log_odds,3,tenure,1.220069814949146,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.12708061156512168
+Logistic Regression,raw_log_odds,4,TotalCharges,0.5097241660575724,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.05309209191018129
+Logistic Regression,raw_log_odds,5,Contract_Two year,0.4842597136160784,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.05043975337202075
+Logistic Regression,raw_log_odds,6,StreamingTV_Yes,0.4713913267695241,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.04909940181977384
+Logistic Regression,raw_log_odds,7,StreamingMovies_Yes,0.4554898874339053,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.04744313214505826
+Logistic Regression,raw_log_odds,8,MultipleLines_Yes,0.3293890191308555,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.03430865798096104
+Logistic Regression,raw_log_odds,9,MultipleLines_No phone service,0.313370864834655,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.032640231453918006
+Logistic Regression,raw_log_odds,10,Contract_One year,0.2658321861005979,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.027688675163859616
+Logistic Regression,raw_log_odds,11,DeviceProtection_Yes,0.1803098250070768,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.018780796436681343
+Logistic Regression,raw_log_odds,12,OnlineSecurity_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,13,StreamingTV_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,14,InternetService_No,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,15,TechSupport_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,16,StreamingMovies_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,17,DeviceProtection_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,18,OnlineBackup_No internet service,0.1531374266816732,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015950560859525207
+Logistic Regression,raw_log_odds,19,PhoneService_Yes,0.1465102497382513,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015260284214204356
+Logistic Regression,raw_log_odds,20,PaymentMethod_Electronic check,0.1370052894288793,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.014270262041524385
+Logistic Regression,raw_log_odds,21,PaperlessBilling_Yes,0.1228072771944149,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.012791418736282856
+Logistic Regression,raw_log_odds,22,Dependents_Yes,0.0789400660883914,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.008222276916114048
+Logistic Regression,raw_log_odds,23,OnlineBackup_Yes,0.0762560520021048,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.007942714101465674
+Logistic Regression,raw_log_odds,24,SeniorCitizen_1,0.0665500458314263,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.006931751298426343
+Logistic Regression,raw_log_odds,25,PaymentMethod_Mailed check,0.0400616617711658,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0041727616041439455
+Logistic Regression,raw_log_odds,26,gender_Male,0.0257452455864541,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0026815855239867613
+Logistic Regression,raw_log_odds,27,OnlineSecurity_Yes,0.021442698146863,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.002233438743194569
+Logistic Regression,raw_log_odds,28,Partner_Yes,0.015326541673735,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0015963892108565524
+Logistic Regression,raw_log_odds,29,PaymentMethod_Credit card (automatic),0.0149771783644621,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0015600000612711533
+Logistic Regression,raw_log_odds,30,TechSupport_Yes,0.0078966758354074,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0008225057141807235

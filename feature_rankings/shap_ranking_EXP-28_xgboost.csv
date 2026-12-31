@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,Condition,Reduction,ReductionPercent,SamplingSeed,ModelRandomState,RelativeImportance
+XGBoost,probability,1,tenure,0.07938480631198662,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.22013638592351695
+XGBoost,probability,2,InternetService_Fiber optic,0.047749628761020124,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.13241111483386497
+XGBoost,probability,3,Contract_Two year,0.043291974799763586,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.12004991023670147
+XGBoost,probability,4,Contract_One year,0.02767265528618465,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.07673708114455872
+XGBoost,probability,5,PaymentMethod_Electronic check,0.02235714600091396,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.06199701868470106
+XGBoost,probability,6,MonthlyCharges,0.020839667931342967,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.05778900768772627
+XGBoost,probability,7,InternetService_No,0.02038044998746478,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.056515582920280444
+XGBoost,probability,8,OnlineSecurity_Yes,0.013264395602747716,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.03678255632410322
+XGBoost,probability,9,PaperlessBilling_Yes,0.012027583778771382,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.03335284102156034
+XGBoost,probability,10,TechSupport_Yes,0.011903376340827096,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.033008410169308625
+XGBoost,probability,11,TotalCharges,0.01037664906361164,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.028774750849460733
+XGBoost,probability,12,MultipleLines_Yes,0.010032080861353595,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.027819253163276967
+XGBoost,probability,13,SeniorCitizen_1,0.007636761916424391,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.02117696378615685
+XGBoost,probability,14,StreamingTV_Yes,0.006593272107307853,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.01828333607578414
+XGBoost,probability,15,PhoneService_Yes,0.005998423883365997,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.01663380458134487
+XGBoost,probability,16,StreamingMovies_Yes,0.0057640435276392205,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.015983861011055273
+XGBoost,probability,17,Dependents_Yes,0.005319695385767912,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.014751670638769759
+XGBoost,probability,18,OnlineSecurity_No internet service,0.002961326862286246,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.008211845859268542
+XGBoost,probability,19,OnlineBackup_Yes,0.0027579358121144325,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.007647836538164345
+XGBoost,probability,20,gender_Male,0.001206231817892959,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0033449160527436544
+XGBoost,probability,21,OnlineBackup_No internet service,0.0007073069451122084,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.001961382812016694
+XGBoost,probability,22,Partner_Yes,0.0006660120035634927,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0018468707332981178
+XGBoost,probability,23,PaymentMethod_Mailed check,0.0006405226621797483,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0017761880453573526
+XGBoost,probability,24,DeviceProtection_Yes,0.0005843218576498444,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0016203415733437403
+XGBoost,probability,25,PaymentMethod_Credit card (automatic),0.0005002000461218825,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.001387069333636724
+XGBoost,probability,26,MultipleLines_No phone service,0.0,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0
+XGBoost,probability,27,StreamingTV_No internet service,0.0,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0
+XGBoost,probability,28,TechSupport_No internet service,0.0,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0
+XGBoost,probability,29,DeviceProtection_No internet service,0.0,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0
+XGBoost,probability,30,StreamingMovies_No internet service,0.0,EXP-28,class_imbalance,20% minority reduction,,20,25.0,,0.0

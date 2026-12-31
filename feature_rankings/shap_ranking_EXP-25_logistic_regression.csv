@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,Condition,Reduction,ReductionPercent,SamplingSeed,ModelRandomState,RelativeImportance
+Logistic Regression,raw_log_odds,1,MonthlyCharges,1.8466260779133337,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.20907293929717904
+Logistic Regression,raw_log_odds,2,tenure,1.2112121627162797,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.13713208645777092
+Logistic Regression,raw_log_odds,3,InternetService_Fiber optic,1.1806608591005223,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.13367310203060162
+Logistic Regression,raw_log_odds,4,TotalCharges,0.5023996219234701,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.056881123316542395
+Logistic Regression,raw_log_odds,5,Contract_Two year,0.5020856038496896,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.05684557054142297
+Logistic Regression,raw_log_odds,6,StreamingMovies_Yes,0.40613436143550796,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.04598207818599301
+Logistic Regression,raw_log_odds,7,StreamingTV_Yes,0.402223114899352,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.04553925122746003
+Logistic Regression,raw_log_odds,8,MultipleLines_Yes,0.30856011702516795,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.03493483135970371
+Logistic Regression,raw_log_odds,9,Contract_One year,0.2944678798928892,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.0333393240321739
+Logistic Regression,raw_log_odds,10,MultipleLines_No phone service,0.2728134893747404,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.03088763815571634
+Logistic Regression,raw_log_odds,11,DeviceProtection_Yes,0.15078828662477312,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.017072081171869164
+Logistic Regression,raw_log_odds,12,PhoneService_Yes,0.1456055262475853,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.016485294838300194
+Logistic Regression,raw_log_odds,13,InternetService_No,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,14,OnlineSecurity_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,15,TechSupport_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,16,StreamingMovies_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,17,DeviceProtection_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,18,OnlineBackup_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,19,StreamingTV_No internet service,0.13528544390552416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.015316866657386732
+Logistic Regression,raw_log_odds,20,PaymentMethod_Electronic check,0.12588855312982006,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.014252961193129982
+Logistic Regression,raw_log_odds,21,PaperlessBilling_Yes,0.12278498312857107,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.013901578468583552
+Logistic Regression,raw_log_odds,22,Dependents_Yes,0.08017659758401163,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.009077504709929223
+Logistic Regression,raw_log_odds,23,SeniorCitizen_1,0.07016960000536934,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.007944523635779847
+Logistic Regression,raw_log_odds,24,OnlineBackup_Yes,0.06785233737876344,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.0076821657527938935
+Logistic Regression,raw_log_odds,25,OnlineSecurity_Yes,0.05487392083209523,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.006212763946283495
+Logistic Regression,raw_log_odds,26,TechSupport_Yes,0.04078978331060421,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.00461817364762856
+Logistic Regression,raw_log_odds,27,gender_Male,0.03286080588253602,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.003720463690894696
+Logistic Regression,raw_log_odds,28,Partner_Yes,0.027469136805832416,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.003110024948007499
+Logistic Regression,raw_log_odds,29,PaymentMethod_Credit card (automatic),0.019977940350400163,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.002261880063386555
+Logistic Regression,raw_log_odds,30,PaymentMethod_Mailed check,0.01903015377349212,EXP-25,class_imbalance,10% minority reduction,,10,25.0,,0.002154572727142018

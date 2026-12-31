@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,Condition,Reduction,ReductionPercent,SamplingSeed,ModelRandomState,RelativeImportance
+Random Forest,probability,1,tenure,0.0641734056861867,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.16200118111674253
+Random Forest,probability,2,InternetService_Fiber optic,0.0547304065521906,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.13816300396790177
+Random Forest,probability,3,TotalCharges,0.0374510235162443,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.09454243512228648
+Random Forest,probability,4,Contract_Two year,0.0356461931452363,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.08998626970310257
+Random Forest,probability,5,Contract_One year,0.0207718170585128,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.05243696919991114
+Random Forest,probability,6,MonthlyCharges,0.019999519577649,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.05048735934617774
+Random Forest,probability,7,PaymentMethod_Electronic check,0.0172747949321342,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.04360898650510055
+Random Forest,probability,8,OnlineSecurity_Yes,0.0135906607302319,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.03430865273414053
+Random Forest,probability,9,TechSupport_Yes,0.0119034065207149,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.03004929994051459
+Random Forest,probability,10,DeviceProtection_No internet service,0.0100570591249544,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.025388327756371867
+Random Forest,probability,11,TechSupport_No internet service,0.0100076498809233,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0252635976472942
+Random Forest,probability,12,OnlineSecurity_No internet service,0.0094286940941423,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.023802065097010935
+Random Forest,probability,13,StreamingMovies_No internet service,0.0093807304432048,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.023680984284492695
+Random Forest,probability,14,MultipleLines_Yes,0.0083638402035087,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.021113917473321173
+Random Forest,probability,15,StreamingTV_No internet service,0.0078014597748333,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.019694228231209386
+Random Forest,probability,16,PaperlessBilling_Yes,0.0077757772576695,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.019629394550183754
+Random Forest,probability,17,InternetService_No,0.0072906552748465,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0184047387389068
+Random Forest,probability,18,SeniorCitizen_1,0.0066256114265795,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.016725883023495265
+Random Forest,probability,19,StreamingTV_Yes,0.0065304112832777,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.016485557058362726
+Random Forest,probability,20,OnlineBackup_No internet service,0.0061819580192614,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015605911670510487
+Random Forest,probability,21,OnlineBackup_Yes,0.0059830477429518,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.015103776878787115
+Random Forest,probability,22,StreamingMovies_Yes,0.0047605272811038,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.012017611252371066
+Random Forest,probability,23,Dependents_Yes,0.0044155975434454,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.011146860755253896
+Random Forest,probability,24,gender_Male,0.0034068369307801,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.008600316607122396
+Random Forest,probability,25,Partner_Yes,0.0028165420576739,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.00711015934294363
+Random Forest,probability,26,PaymentMethod_Credit card (automatic),0.0023811147593627,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.006010954214859392
+Random Forest,probability,27,PaymentMethod_Mailed check,0.0022816114953374,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.005759765328673483
+Random Forest,probability,28,MultipleLines_No phone service,0.0017943437650666,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.004529692731156109
+Random Forest,probability,29,DeviceProtection_Yes,0.0017032136844341,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.004299641348657848
+Random Forest,probability,30,PhoneService_Yes,0.001601335986322,BASELINE,class_imbalance,Original Training Distribution,0.0,0,,42.0,0.0040424583731380115

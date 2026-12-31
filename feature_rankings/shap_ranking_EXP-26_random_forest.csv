@@ -1,0 +1,31 @@
+Model,Output_Scale,Rank,Feature,MeanAbsSHAP,ExperimentID,ScenarioFamily,Condition,Reduction,ReductionPercent,SamplingSeed,ModelRandomState,RelativeImportance
+Random Forest,probability,1,tenure,0.06361947710939157,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.16757203321236047
+Random Forest,probability,2,InternetService_Fiber optic,0.04994072342583211,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.13154255496588255
+Random Forest,probability,3,TotalCharges,0.03431113459815524,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0903746281433533
+Random Forest,probability,4,Contract_Two year,0.03430266740303519,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.09035232577360208
+Random Forest,probability,5,MonthlyCharges,0.020266052567477905,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.05338025064370619
+Random Forest,probability,6,Contract_One year,0.019585923727146945,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.05158880912612416
+Random Forest,probability,7,PaymentMethod_Electronic check,0.018238373837951904,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0480393980802077
+Random Forest,probability,8,OnlineSecurity_Yes,0.013933040812170854,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.03669926387027165
+Random Forest,probability,9,TechSupport_Yes,0.010801925600099897,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.02845198856798177
+Random Forest,probability,10,DeviceProtection_No internet service,0.010656662438745813,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.02806936921295149
+Random Forest,probability,11,TechSupport_No internet service,0.009554705823253691,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0251668444051428
+Random Forest,probability,12,MultipleLines_Yes,0.009015072684233806,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.023745464877944805
+Random Forest,probability,13,StreamingMovies_No internet service,0.008764537677204467,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.023085562243935546
+Random Forest,probability,14,PaperlessBilling_Yes,0.008357856325005117,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0220143742343199
+Random Forest,probability,15,OnlineSecurity_No internet service,0.00815143056161456,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.02147065419054634
+Random Forest,probability,16,StreamingTV_No internet service,0.007962525688526376,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.020973083712048386
+Random Forest,probability,17,SeniorCitizen_1,0.006928238839327663,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.01824879929287561
+Random Forest,probability,18,InternetService_No,0.006674334568348535,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.017580022106038377
+Random Forest,probability,19,StreamingTV_Yes,0.005801798992031772,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.015281786294981474
+Random Forest,probability,20,OnlineBackup_No internet service,0.005286418648990763,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.013924287995953225
+Random Forest,probability,21,OnlineBackup_Yes,0.004929967088133897,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.012985403938610243
+Random Forest,probability,22,StreamingMovies_Yes,0.0047796376811037366,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.012589440225416916
+Random Forest,probability,23,gender_Male,0.003389295565771915,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.008927315578804025
+Random Forest,probability,24,Dependents_Yes,0.003230649419917651,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.008509445793794753
+Random Forest,probability,25,Partner_Yes,0.002729928916694573,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0071905611281453865
+Random Forest,probability,26,PaymentMethod_Credit card (automatic),0.002501545219495708,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.006589004462937896
+Random Forest,probability,27,PaymentMethod_Mailed check,0.0022520556747193427,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.005931855549068088
+Random Forest,probability,28,MultipleLines_No phone service,0.0014125606727079505,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.003720647743685215
+Random Forest,probability,29,DeviceProtection_Yes,0.001292845265964739,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0034053205038792273
+Random Forest,probability,30,PhoneService_Yes,0.000983116903664425,EXP-26,class_imbalance,10% minority reduction,,10,26.0,,0.0025895041254303

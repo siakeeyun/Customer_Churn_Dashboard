@@ -1,0 +1,31 @@
+Feature,EXP-25,EXP-26,EXP-27,EXP-28,EXP-29,EXP-30,EXP-31,EXP-32,EXP-33
+Contract_One year,9,9,9,9,9,9,9,9,9
+Contract_Two year,7,7,7,7,6,7,7,6,8
+Dependents_Yes,24,24,24,23,24,24,22,26,25
+DeviceProtection_No internet service,21,20,17,15,21,17,19,19,20
+DeviceProtection_Yes,11,11,11,11,12,11,11,12,11
+InternetService_Fiber optic,2,2,2,2,2,2,3,2,2
+InternetService_No,18,17,19,21,18,21,21,20,21
+MonthlyCharges,1,1,1,1,1,1,1,1,1
+MultipleLines_No phone service,10,10,10,10,10,10,10,10,10
+MultipleLines_Yes,8,8,8,8,7,6,8,7,7
+OnlineBackup_No internet service,15,15,15,20,19,19,17,21,16
+OnlineBackup_Yes,23,22,22,22,23,22,25,23,23
+OnlineSecurity_No internet service,20,19,18,19,16,20,16,16,18
+OnlineSecurity_Yes,25,30,29,25,30,30,27,28,30
+PaperlessBilling_Yes,13,13,13,13,13,13,13,13,13
+Partner_Yes,28,27,28,26,29,27,24,29,29
+PaymentMethod_Credit card (automatic),29,29,26,29,27,28,29,27,27
+PaymentMethod_Electronic check,12,12,12,12,11,12,12,11,12
+PaymentMethod_Mailed check,30,25,25,30,25,26,30,25,28
+PhoneService_Yes,14,14,14,14,14,18,14,14,14
+SeniorCitizen_1,22,23,23,24,15,23,23,15,22
+StreamingMovies_No internet service,16,18,20,16,20,14,20,17,15
+StreamingMovies_Yes,5,5,5,5,5,5,5,5,5
+StreamingTV_No internet service,19,21,16,17,22,16,18,22,19
+StreamingTV_Yes,6,4,4,6,4,4,6,4,4
+TechSupport_No internet service,17,16,21,18,17,15,15,18,17
+TechSupport_Yes,26,28,30,28,28,29,26,30,26
+TotalCharges,4,6,6,4,8,8,4,8,6
+gender_Male,27,26,27,27,26,25,28,24,24
+tenure,3,3,3,3,3,3,2,3,3
