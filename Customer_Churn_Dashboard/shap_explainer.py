@@ -9,11 +9,12 @@ import shap
 from model_loader import get_model
 
 
+
 # ============================================================
 # 1. Configuration
 # ============================================================
 
-BASE_DIR = Path(r"C:\Users\user")
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 X_TRAIN_PATH = BASE_DIR / "X_train.csv"
 X_TEST_PATH = BASE_DIR / "X_test.csv"
@@ -33,6 +34,7 @@ SHAP_VALUES_DIR = CHAPTER_OUTPUT_DIR / "shap_values"
 RANDOM_STATE = 42
 BACKGROUND_SIZE = 100
 MAX_DISPLAY = 20
+
 
 MODEL_SLUGS = {
     "Logistic Regression": "logistic_regression",
