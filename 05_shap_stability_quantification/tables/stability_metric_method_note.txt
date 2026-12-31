@@ -1,0 +1,38 @@
+SHAP Stability Quantification — Method Note
+
+Metrics
+1. Jaccard Similarity = |Top-10(baseline) ∩ Top-10(perturbed)| /
+   |Top-10(baseline) ∪ Top-10(perturbed)|.
+   Range: 0–1; higher values indicate more overlap between dominant feature sets.
+2. Spearman rank correlation is calculated between baseline and perturbed
+   feature ranks, aligned by feature name over the common feature set.
+   Range: -1–1; values nearer +1 indicate more similar rank ordering.
+
+Baseline pairing
+- Random Seed Variation, Class Imbalance, Gaussian Noise Injection,
+  and Feature Corruption all use the corresponding model-specific
+  Chapter 5.7 SHAP ranking as the reference baseline.
+- For Random Seed Variation, Seed 42 is the Chapter 5.7
+  reference baseline, not an independent perturbation condition.
+- Seeds 1, 21, and 84 are compared against the Chapter 5.7
+  baseline rankings.
+- The Seed 42 baseline is represented by the authoritative
+  Chapter 5.7 ranking and is excluded from perturbation-only
+  summary statistics.
+- Original baseline rows from the three perturbation scripts are replaced
+  with Chapter 5.7 rankings.
+- Baseline self-comparisons are retained for traceability and excluded
+  from perturbation-only summary statistics.
+
+Interpretation safeguards
+- Baseline self-comparisons are retained in the detailed results for auditability,
+  but excluded from perturbation-only summary means and plots.
+- SpearmanPValue_DescriptiveOnly is included as descriptive metadata; the main
+  objective is ranking stability, not hypothesis testing.
+- FeatureCoverage reports the fraction of the union of baseline and perturbed
+  feature names that is shared. Spearman uses common features only; review this
+  field before interpreting correlations when feature spaces differ.
+- No universal threshold is imposed for calling a result 'stable'. Interpret
+  values comparatively across models and perturbation severity.
+- This script consumes stored ranking CSVs only; it does not rerun the models,
+  alter the four experiments, or recompute SHAP values.

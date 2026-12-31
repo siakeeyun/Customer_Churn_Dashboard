@@ -1,0 +1,31 @@
+Rank,Feature,Mean_Absolute_SHAP,Model,Output_Scale
+1,tenure,0.06417340568618679,Random Forest,probability
+2,InternetService_Fiber optic,0.05473040655219065,Random Forest,probability
+3,TotalCharges,0.03745102351624436,Random Forest,probability
+4,Contract_Two year,0.035646193145236364,Random Forest,probability
+5,Contract_One year,0.020771817058512814,Random Forest,probability
+6,MonthlyCharges,0.019999519577649023,Random Forest,probability
+7,PaymentMethod_Electronic check,0.017274794932134283,Random Forest,probability
+8,OnlineSecurity_Yes,0.013590660730231999,Random Forest,probability
+9,TechSupport_Yes,0.011903406520714966,Random Forest,probability
+10,DeviceProtection_No internet service,0.01005705912495449,Random Forest,probability
+11,TechSupport_No internet service,0.010007649880923364,Random Forest,probability
+12,OnlineSecurity_No internet service,0.009428694094142325,Random Forest,probability
+13,StreamingMovies_No internet service,0.009380730443204819,Random Forest,probability
+14,MultipleLines_Yes,0.008363840203508758,Random Forest,probability
+15,StreamingTV_No internet service,0.007801459774833358,Random Forest,probability
+16,PaperlessBilling_Yes,0.00777577725766957,Random Forest,probability
+17,InternetService_No,0.007290655274846534,Random Forest,probability
+18,SeniorCitizen_1,0.0066256114265795096,Random Forest,probability
+19,StreamingTV_Yes,0.006530411283277726,Random Forest,probability
+20,OnlineBackup_No internet service,0.006181958019261457,Random Forest,probability
+21,OnlineBackup_Yes,0.005983047742951855,Random Forest,probability
+22,StreamingMovies_Yes,0.004760527281103809,Random Forest,probability
+23,Dependents_Yes,0.004415597543445471,Random Forest,probability
+24,gender_Male,0.003406836930780128,Random Forest,probability
+25,Partner_Yes,0.0028165420576739225,Random Forest,probability
+26,PaymentMethod_Credit card (automatic),0.0023811147593627954,Random Forest,probability
+27,PaymentMethod_Mailed check,0.002281611495337457,Random Forest,probability
+28,MultipleLines_No phone service,0.0017943437650666367,Random Forest,probability
+29,DeviceProtection_Yes,0.0017032136844341449,Random Forest,probability
+30,PhoneService_Yes,0.00160133598632204,Random Forest,probability

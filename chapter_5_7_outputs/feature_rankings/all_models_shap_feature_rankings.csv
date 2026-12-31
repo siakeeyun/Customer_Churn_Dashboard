@@ -1,0 +1,91 @@
+Model,Output_Scale,Rank,Feature,Mean_Absolute_SHAP
+Logistic Regression,raw_log_odds,1,MonthlyCharges,2.1869372732927186
+Logistic Regression,raw_log_odds,2,InternetService_Fiber optic,1.3584999391263761
+Logistic Regression,raw_log_odds,3,tenure,1.220069814949146
+Logistic Regression,raw_log_odds,4,TotalCharges,0.5097241660575724
+Logistic Regression,raw_log_odds,5,Contract_Two year,0.4842597136160784
+Logistic Regression,raw_log_odds,6,StreamingTV_Yes,0.47139132676952417
+Logistic Regression,raw_log_odds,7,StreamingMovies_Yes,0.4554898874339053
+Logistic Regression,raw_log_odds,8,MultipleLines_Yes,0.3293890191308555
+Logistic Regression,raw_log_odds,9,MultipleLines_No phone service,0.31337086483465504
+Logistic Regression,raw_log_odds,10,Contract_One year,0.26583218610059794
+Logistic Regression,raw_log_odds,11,DeviceProtection_Yes,0.1803098250070768
+Logistic Regression,raw_log_odds,12,OnlineSecurity_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,13,StreamingTV_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,14,InternetService_No,0.15313742668167324
+Logistic Regression,raw_log_odds,15,TechSupport_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,16,StreamingMovies_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,17,DeviceProtection_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,18,OnlineBackup_No internet service,0.15313742668167324
+Logistic Regression,raw_log_odds,19,PhoneService_Yes,0.14651024973825133
+Logistic Regression,raw_log_odds,20,PaymentMethod_Electronic check,0.1370052894288793
+Logistic Regression,raw_log_odds,21,PaperlessBilling_Yes,0.12280727719441492
+Logistic Regression,raw_log_odds,22,Dependents_Yes,0.07894006608839149
+Logistic Regression,raw_log_odds,23,OnlineBackup_Yes,0.07625605200210485
+Logistic Regression,raw_log_odds,24,SeniorCitizen_1,0.06655004583142632
+Logistic Regression,raw_log_odds,25,PaymentMethod_Mailed check,0.0400616617711658
+Logistic Regression,raw_log_odds,26,gender_Male,0.025745245586454173
+Logistic Regression,raw_log_odds,27,OnlineSecurity_Yes,0.021442698146863066
+Logistic Regression,raw_log_odds,28,Partner_Yes,0.015326541673735003
+Logistic Regression,raw_log_odds,29,PaymentMethod_Credit card (automatic),0.014977178364462171
+Logistic Regression,raw_log_odds,30,TechSupport_Yes,0.007896675835407475
+Random Forest,probability,1,tenure,0.06417340568618679
+Random Forest,probability,2,InternetService_Fiber optic,0.05473040655219065
+Random Forest,probability,3,TotalCharges,0.03745102351624436
+Random Forest,probability,4,Contract_Two year,0.035646193145236364
+Random Forest,probability,5,Contract_One year,0.020771817058512814
+Random Forest,probability,6,MonthlyCharges,0.019999519577649023
+Random Forest,probability,7,PaymentMethod_Electronic check,0.017274794932134283
+Random Forest,probability,8,OnlineSecurity_Yes,0.013590660730231999
+Random Forest,probability,9,TechSupport_Yes,0.011903406520714966
+Random Forest,probability,10,DeviceProtection_No internet service,0.01005705912495449
+Random Forest,probability,11,TechSupport_No internet service,0.010007649880923364
+Random Forest,probability,12,OnlineSecurity_No internet service,0.009428694094142325
+Random Forest,probability,13,StreamingMovies_No internet service,0.009380730443204819
+Random Forest,probability,14,MultipleLines_Yes,0.008363840203508758
+Random Forest,probability,15,StreamingTV_No internet service,0.007801459774833358
+Random Forest,probability,16,PaperlessBilling_Yes,0.00777577725766957
+Random Forest,probability,17,InternetService_No,0.007290655274846534
+Random Forest,probability,18,SeniorCitizen_1,0.0066256114265795096
+Random Forest,probability,19,StreamingTV_Yes,0.006530411283277726
+Random Forest,probability,20,OnlineBackup_No internet service,0.006181958019261457
+Random Forest,probability,21,OnlineBackup_Yes,0.005983047742951855
+Random Forest,probability,22,StreamingMovies_Yes,0.004760527281103809
+Random Forest,probability,23,Dependents_Yes,0.004415597543445471
+Random Forest,probability,24,gender_Male,0.003406836930780128
+Random Forest,probability,25,Partner_Yes,0.0028165420576739225
+Random Forest,probability,26,PaymentMethod_Credit card (automatic),0.0023811147593627954
+Random Forest,probability,27,PaymentMethod_Mailed check,0.002281611495337457
+Random Forest,probability,28,MultipleLines_No phone service,0.0017943437650666367
+Random Forest,probability,29,DeviceProtection_Yes,0.0017032136844341449
+Random Forest,probability,30,PhoneService_Yes,0.00160133598632204
+XGBoost,probability,1,tenure,0.08077582917799651
+XGBoost,probability,2,InternetService_Fiber optic,0.057782810046050265
+XGBoost,probability,3,Contract_Two year,0.053042738582714764
+XGBoost,probability,4,Contract_One year,0.031111524371979216
+XGBoost,probability,5,PaymentMethod_Electronic check,0.02393459178337927
+XGBoost,probability,6,InternetService_No,0.0216891646545965
+XGBoost,probability,7,MonthlyCharges,0.018941356784899742
+XGBoost,probability,8,OnlineSecurity_Yes,0.01430076705647192
+XGBoost,probability,9,TotalCharges,0.013209968732756991
+XGBoost,probability,10,PaperlessBilling_Yes,0.011223618220769387
+XGBoost,probability,11,TechSupport_Yes,0.010785990148877666
+XGBoost,probability,12,MultipleLines_Yes,0.010387283025641769
+XGBoost,probability,13,SeniorCitizen_1,0.009991927004019225
+XGBoost,probability,14,StreamingTV_Yes,0.009789918205132342
+XGBoost,probability,15,StreamingMovies_Yes,0.008044645413268669
+XGBoost,probability,16,PhoneService_Yes,0.006596723290438822
+XGBoost,probability,17,OnlineSecurity_No internet service,0.004639743748583174
+XGBoost,probability,18,OnlineBackup_Yes,0.004011952150440558
+XGBoost,probability,19,Dependents_Yes,0.003858869100231458
+XGBoost,probability,20,gender_Male,0.0011972539747354682
+XGBoost,probability,21,OnlineBackup_No internet service,0.0009067374800791838
+XGBoost,probability,22,DeviceProtection_Yes,0.0006108371427443833
+XGBoost,probability,23,PaymentMethod_Mailed check,0.0004244669965617351
+XGBoost,probability,24,MultipleLines_No phone service,0.0003458693752891031
+XGBoost,probability,25,Partner_Yes,0.00017008054437196463
+XGBoost,probability,26,PaymentMethod_Credit card (automatic),5.9089433324471875e-05
+XGBoost,probability,27,StreamingTV_No internet service,0.0
+XGBoost,probability,28,TechSupport_No internet service,0.0
+XGBoost,probability,29,DeviceProtection_No internet service,0.0
+XGBoost,probability,30,StreamingMovies_No internet service,0.0

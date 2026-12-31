@@ -1,0 +1,43 @@
+SHAP Stability Quantification log
+============================================================================
+SHAP STABILITY QUANTIFICATION
+Robustness input root: C:\Users\user\chapter_5_8_robustness_raw_outputs
+Output directory: C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification
+Top-K: 10; reference baseline: Chapter 5.7 SHAP rankings
+Loaded random_seed: 270 ranking rows from C:\Users\user\chapter_5_8_robustness_raw_outputs\01_random_seed\feature_rankings\random_seed_shap_rankings_long.csv
+Loaded class_imbalance: 900 ranking rows from C:\Users\user\chapter_5_8_robustness_raw_outputs\02_class_imbalance\feature_rankings\class_imbalance_shap_rankings_long.csv
+Loaded gaussian_noise: 360 ranking rows from C:\Users\user\chapter_5_8_robustness_raw_outputs\03_gaussian_noise\feature_rankings\gaussian_noise_shap_rankings_long.csv
+Loaded feature_corruption: 360 ranking rows from C:\Users\user\chapter_5_8_robustness_raw_outputs\04_feature_corruption\feature_rankings\feature_corruption_shap_rankings_long.csv
+
+Summary by experiment and model:
+    ScenarioFamily               Model  ConditionsCompared  JaccardMean  JaccardSD  JaccardMedian  SpearmanMean  SpearmanSD  SpearmanMedian  FeatureCoverageMean  ConditionsWithFullCoverage
+   class_imbalance Logistic Regression                   9       1.0000     0.0000         1.0000        0.9610      0.0185          0.9648                  1.0                           9
+   class_imbalance       Random Forest                   9       0.9394     0.0909         1.0000        0.9864      0.0081          0.9893                  1.0                           9
+   class_imbalance             XGBoost                   9       0.8384     0.0606         0.8182        0.9743      0.0118          0.9737                  1.0                           9
+feature_corruption Logistic Regression                   3       1.0000     0.0000         1.0000        0.9935      0.0052          0.9942                  1.0                           3
+feature_corruption       Random Forest                   3       1.0000     0.0000         1.0000        0.9993      0.0007          0.9991                  1.0                           3
+feature_corruption             XGBoost                   3       1.0000     0.0000         1.0000        0.9997      0.0003          0.9996                  1.0                           3
+    gaussian_noise Logistic Regression                   3       1.0000     0.0000         1.0000        1.0000      0.0000          1.0000                  1.0                           3
+    gaussian_noise       Random Forest                   3       1.0000     0.0000         1.0000        0.9991      0.0009          0.9991                  1.0                           3
+    gaussian_noise             XGBoost                   3       1.0000     0.0000         1.0000        0.9997      0.0003          0.9996                  1.0                           3
+       random_seed Logistic Regression                   3       1.0000     0.0000         1.0000        1.0000      0.0000          1.0000                  1.0                           3
+       random_seed       Random Forest                   3       0.8182     0.0000         0.8182        0.9536      0.0043          0.9528                  1.0                           3
+       random_seed             XGBoost                   3       0.8182     0.0000         0.8182        0.9746      0.0047          0.9751                  1.0                           3
+
+Output files:
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\logs\stability_input_issues.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\logs\stability_quantification.log
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\metrics\shap_stability_all_conditions.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\metrics\shap_stability_overall_by_experiment.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\metrics\shap_stability_perturbations_only.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\metrics\shap_stability_summary_by_experiment_and_model.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\plots\01_jaccard_similarity_heatmap.png
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\plots\02_spearman_rank_correlation_heatmap.png
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\plots\03_jaccard_vs_spearman_scatter.png
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\plots\04_mean_jaccard_by_experiment.png
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\plots\05_mean_spearman_by_experiment.png
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\tables\all_experiment_shap_rankings_combined.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\tables\input_audit.csv
+- C:\Users\user\chapter_5_8_robustness_raw_outputs\05_shap_stability_quantification\tables\stability_metric_method_note.txt
+
+Stability quantification completed.

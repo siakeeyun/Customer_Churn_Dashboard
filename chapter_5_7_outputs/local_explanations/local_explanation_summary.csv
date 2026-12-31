@@ -1,0 +1,4 @@
+Model,Sample_Index,Actual_Churn,Predicted_Churn,Predicted_Churn_Probability,SHAP_Base_Value,SHAP_Output_Scale,Top_Feature_By_Absolute_SHAP,Top_Feature_SHAP_Value
+Logistic Regression,8,1,1,0.7255665870468578,-1.8813098352375341,raw_log_odds,MonthlyCharges,-2.372882762135173
+Random Forest,8,1,1,0.5962427863778543,0.23876030142118393,probability,InternetService_Fiber optic,0.1025170238663381
+XGBoost,8,1,1,0.6077507138252258,0.2402513183691454,probability,InternetService_Fiber optic,0.10334916462543718

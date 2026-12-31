@@ -1,0 +1,31 @@
+Rank,Feature,Mean_Absolute_SHAP,Model,Output_Scale
+1,MonthlyCharges,2.1869372732927186,Logistic Regression,raw_log_odds
+2,InternetService_Fiber optic,1.3584999391263761,Logistic Regression,raw_log_odds
+3,tenure,1.220069814949146,Logistic Regression,raw_log_odds
+4,TotalCharges,0.5097241660575724,Logistic Regression,raw_log_odds
+5,Contract_Two year,0.4842597136160784,Logistic Regression,raw_log_odds
+6,StreamingTV_Yes,0.47139132676952417,Logistic Regression,raw_log_odds
+7,StreamingMovies_Yes,0.4554898874339053,Logistic Regression,raw_log_odds
+8,MultipleLines_Yes,0.3293890191308555,Logistic Regression,raw_log_odds
+9,MultipleLines_No phone service,0.31337086483465504,Logistic Regression,raw_log_odds
+10,Contract_One year,0.26583218610059794,Logistic Regression,raw_log_odds
+11,DeviceProtection_Yes,0.1803098250070768,Logistic Regression,raw_log_odds
+12,OnlineSecurity_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+13,StreamingTV_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+14,InternetService_No,0.15313742668167324,Logistic Regression,raw_log_odds
+15,TechSupport_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+16,StreamingMovies_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+17,DeviceProtection_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+18,OnlineBackup_No internet service,0.15313742668167324,Logistic Regression,raw_log_odds
+19,PhoneService_Yes,0.14651024973825133,Logistic Regression,raw_log_odds
+20,PaymentMethod_Electronic check,0.1370052894288793,Logistic Regression,raw_log_odds
+21,PaperlessBilling_Yes,0.12280727719441492,Logistic Regression,raw_log_odds
+22,Dependents_Yes,0.07894006608839149,Logistic Regression,raw_log_odds
+23,OnlineBackup_Yes,0.07625605200210485,Logistic Regression,raw_log_odds
+24,SeniorCitizen_1,0.06655004583142632,Logistic Regression,raw_log_odds
+25,PaymentMethod_Mailed check,0.0400616617711658,Logistic Regression,raw_log_odds
+26,gender_Male,0.025745245586454173,Logistic Regression,raw_log_odds
+27,OnlineSecurity_Yes,0.021442698146863066,Logistic Regression,raw_log_odds
+28,Partner_Yes,0.015326541673735003,Logistic Regression,raw_log_odds
+29,PaymentMethod_Credit card (automatic),0.014977178364462171,Logistic Regression,raw_log_odds
+30,TechSupport_Yes,0.007896675835407475,Logistic Regression,raw_log_odds

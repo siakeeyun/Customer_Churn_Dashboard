@@ -1,0 +1,4 @@
+Model,Explainer,Output_Scale,Mean_Additivity_Absolute_Error,Max_Additivity_Absolute_Error
+Logistic Regression,LinearExplainer,raw_log_odds,5.667897644550461e-16,2.220446049250313e-15
+Random Forest,TreeExplainer,probability,0.00012268552831285896,0.009474123574663873
+XGBoost,TreeExplainer,probability,3.2244281748636896e-08,1.6816751741144387e-07

@@ -1,0 +1,31 @@
+Rank,Feature,Mean_Absolute_SHAP,Model,Output_Scale
+1,tenure,0.08077582917799651,XGBoost,probability
+2,InternetService_Fiber optic,0.057782810046050265,XGBoost,probability
+3,Contract_Two year,0.053042738582714764,XGBoost,probability
+4,Contract_One year,0.031111524371979216,XGBoost,probability
+5,PaymentMethod_Electronic check,0.02393459178337927,XGBoost,probability
+6,InternetService_No,0.0216891646545965,XGBoost,probability
+7,MonthlyCharges,0.018941356784899742,XGBoost,probability
+8,OnlineSecurity_Yes,0.01430076705647192,XGBoost,probability
+9,TotalCharges,0.013209968732756991,XGBoost,probability
+10,PaperlessBilling_Yes,0.011223618220769387,XGBoost,probability
+11,TechSupport_Yes,0.010785990148877666,XGBoost,probability
+12,MultipleLines_Yes,0.010387283025641769,XGBoost,probability
+13,SeniorCitizen_1,0.009991927004019225,XGBoost,probability
+14,StreamingTV_Yes,0.009789918205132342,XGBoost,probability
+15,StreamingMovies_Yes,0.008044645413268669,XGBoost,probability
+16,PhoneService_Yes,0.006596723290438822,XGBoost,probability
+17,OnlineSecurity_No internet service,0.004639743748583174,XGBoost,probability
+18,OnlineBackup_Yes,0.004011952150440558,XGBoost,probability
+19,Dependents_Yes,0.003858869100231458,XGBoost,probability
+20,gender_Male,0.0011972539747354682,XGBoost,probability
+21,OnlineBackup_No internet service,0.0009067374800791838,XGBoost,probability
+22,DeviceProtection_Yes,0.0006108371427443833,XGBoost,probability
+23,PaymentMethod_Mailed check,0.0004244669965617351,XGBoost,probability
+24,MultipleLines_No phone service,0.0003458693752891031,XGBoost,probability
+25,Partner_Yes,0.00017008054437196463,XGBoost,probability
+26,PaymentMethod_Credit card (automatic),5.9089433324471875e-05,XGBoost,probability
+27,StreamingTV_No internet service,0.0,XGBoost,probability
+28,TechSupport_No internet service,0.0,XGBoost,probability
+29,DeviceProtection_No internet service,0.0,XGBoost,probability
+30,StreamingMovies_No internet service,0.0,XGBoost,probability

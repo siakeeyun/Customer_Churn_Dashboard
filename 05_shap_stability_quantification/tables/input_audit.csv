@@ -1,0 +1,5 @@
+ScenarioFamily,InputFile,Rows,Models,Conditions,FeaturesPerModelCondition_Min,FeaturesPerModelCondition_Max,Status
+random_seed,C:\Users\user\chapter_5_8_robustness_raw_outputs\01_random_seed\feature_rankings\random_seed_shap_rankings_long.csv,270,3,3,30,30,loaded
+class_imbalance,C:\Users\user\chapter_5_8_robustness_raw_outputs\02_class_imbalance\feature_rankings\class_imbalance_shap_rankings_long.csv,900,3,10,30,30,loaded
+gaussian_noise,C:\Users\user\chapter_5_8_robustness_raw_outputs\03_gaussian_noise\feature_rankings\gaussian_noise_shap_rankings_long.csv,360,3,4,30,30,loaded
+feature_corruption,C:\Users\user\chapter_5_8_robustness_raw_outputs\04_feature_corruption\feature_rankings\feature_corruption_shap_rankings_long.csv,360,3,4,30,30,loaded

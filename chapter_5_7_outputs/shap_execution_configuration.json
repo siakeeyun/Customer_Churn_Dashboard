@@ -1,0 +1,62 @@
+{
+  "X_TRAIN_PATH": "C:\\Users\\user\\X_train.csv",
+  "X_TEST_PATH": "C:\\Users\\user\\X_test.csv",
+  "Y_TEST_PATH": "C:\\Users\\user\\y_test.csv",
+  "MODEL_PATHS": {
+    "Logistic Regression": "C:\\Users\\user\\fyp_models\\best_lr.pkl",
+    "Random Forest": "C:\\Users\\user\\fyp_models\\best_rf.pkl",
+    "XGBoost": "C:\\Users\\user\\fyp_models\\best_xgb.pkl"
+  },
+  "OUTPUT_DIR": "C:\\Users\\user\\chapter_5_7_outputs",
+  "RANDOM_STATE": 42,
+  "BACKGROUND_SIZE_REQUESTED": 100,
+  "BACKGROUND_SIZE_ACTUAL": 100,
+  "EXPLAIN_SIZE": null,
+  "EXPLAINED_SAMPLES_ACTUAL": 1407,
+  "MAX_DISPLAY": 20,
+  "POSITIVE_LABEL": 1,
+  "LOCAL_CASE_MODE": "correct_churn",
+  "LOCAL_SAMPLE_INDEX": 8,
+  "EXPLAINER_TYPES": {
+    "Logistic Regression": "LinearExplainer",
+    "Random Forest": "TreeExplainer",
+    "XGBoost": "TreeExplainer"
+  },
+  "OUTPUT_SCALES": {
+    "Logistic Regression": "raw_log_odds",
+    "Random Forest": "probability",
+    "XGBoost": "probability"
+  },
+  "FEATURES": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "gender_Male",
+    "SeniorCitizen_1",
+    "Partner_Yes",
+    "Dependents_Yes",
+    "PhoneService_Yes",
+    "MultipleLines_No phone service",
+    "MultipleLines_Yes",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No internet service",
+    "OnlineSecurity_Yes",
+    "OnlineBackup_No internet service",
+    "OnlineBackup_Yes",
+    "DeviceProtection_No internet service",
+    "DeviceProtection_Yes",
+    "TechSupport_No internet service",
+    "TechSupport_Yes",
+    "StreamingTV_No internet service",
+    "StreamingTV_Yes",
+    "StreamingMovies_No internet service",
+    "StreamingMovies_Yes",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaperlessBilling_Yes",
+    "PaymentMethod_Credit card (automatic)",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check"
+  ]
+}
